@@ -1,0 +1,4015 @@
+{
+  "generated_by": "index_docs.py",
+  "items": [
+    {
+      "path": "00_START_HERE/CANONICAL_SOURCES.md",
+      "title": "CANONICAL_SOURCES",
+      "summary": "CANONICAL_SOURCES \u2014 exact source map",
+      "tags": [
+        "00_START_HERE"
+      ],
+      "headings": [],
+      "mtime": 1776474435,
+      "size": 2928
+    },
+    {
+      "path": "00_START_HERE/CURRENT_STATE.md",
+      "title": "CURRENT_STATE",
+      "summary": "CURRENT_STATE \u2014 evidence-based snapshot (2026-04-17)",
+      "tags": [
+        "00_START_HERE"
+      ],
+      "headings": [],
+      "mtime": 1776567958,
+      "size": 5412
+    },
+    {
+      "path": "00_START_HERE/EXECUTION_QUEUE.md",
+      "title": "EXECUTION_QUEUE",
+      "summary": "Approved execution queue (order preserved)",
+      "tags": [
+        "00_START_HERE"
+      ],
+      "headings": [],
+      "mtime": 1776474435,
+      "size": 7212
+    },
+    {
+      "path": "00_START_HERE/OPEN_DECISIONS.md",
+      "title": "OPEN_DECISIONS",
+      "summary": "OPEN_DECISIONS \u2014 execution decision log",
+      "tags": [
+        "00_START_HERE"
+      ],
+      "headings": [],
+      "mtime": 1776567958,
+      "size": 5707
+    },
+    {
+      "path": "00_START_HERE/README.md",
+      "title": "README",
+      "summary": "00_START_HERE \u2014 Execution operator guide",
+      "tags": [
+        "00_START_HERE"
+      ],
+      "headings": [],
+      "mtime": 1776474435,
+      "size": 2495
+    },
+    {
+      "path": "00_START_HERE/specs/employee-link.md",
+      "title": "employee-link",
+      "summary": "Employee <-> User Link: Spec",
+      "tags": [
+        "00_START_HERE",
+        "specs"
+      ],
+      "headings": [],
+      "mtime": 1776567958,
+      "size": 5042
+    },
+    {
+      "path": "PROGRESS_FORENSICS.md",
+      "title": "PROGRESS_FORENSICS",
+      "summary": "Progress report: Forensic collection (host-side)",
+      "tags": [],
+      "headings": [],
+      "mtime": 1776514723,
+      "size": 1179
+    },
+    {
+      "path": "PROGRESS_MEMBERSHIP.md",
+      "title": "PROGRESS_MEMBERSHIP",
+      "summary": "Progress report: Membership bootstrap repair",
+      "tags": [],
+      "headings": [],
+      "mtime": 1776514723,
+      "size": 983
+    },
+    {
+      "path": "PROGRESS_REPORT.md",
+      "title": "Preview and interactively move each top-level directory (skips files and the archive dirs)",
+      "summary": "2026-03-02T19:28:43.747Z - Greeting displayed What changed: PROGRESS_REPORT.md appended Commands run: printf append Result: Greeting printed to user and prompt shown Next step: Wait for user confirmation --- 2026-03-02T19:30:41Z - what changed: appended progress entry noting greeting - commands run: heredoc append to PROGRESS_REPORT.md - result: PROGRESS_REPORT.md updated - next step: waiting for ",
+      "tags": [],
+      "headings": [
+        "# 2026-03-02 19:38:10 UTC",
+        "# 2026-03-02 19:49:58 UTC",
+        "# 2026-03-02 19:55:26 UTC",
+        "# 2026-03-02 19:57:48 UTC",
+        "# 2026-03-02 19:59:10 UTC",
+        "# 2026-03-02 20:00:05 UTC",
+        "# 2026-03-02 20:05:06 UTC",
+        "# 2026-03-02 20:05:27",
+        "# 2026-03-02 20:16:48 UTC",
+        "# 2026-03-02 20:18:44 UTC",
+        "# 2026-03-02 20:20:08 UTC",
+        "# 2026-03-02 20:31:25 UTC",
+        "# 2026-03-02 20:34:25 UTC",
+        "# 2026-03-02 20:45:28 UTC",
+        "# 2026-03-02 20:47:54 UTC",
+        "# 2026-03-02 20:53:25 UTC",
+        "# 2026-03-02 20:57:38 UTC",
+        "# 2026-03-02 20:59:29 UTC",
+        "# 2026-03-02 21:05:30 UTC",
+        "# 2026-03-02 21:07:08 UTC",
+        "# 2026-03-02 22:55:32 UTC",
+        "# 2026-03-16T08:56:00Z - Implemented location-owner delegation and audit logging for location-role assignments.",
+        "# 2026-03-31 01:29:42 UTC",
+        "# Runtime context",
+        "# General rules",
+        "# Mode: bootstrap",
+        "# State update requirements",
+        "# 2026-04-18T00:01:16+00:00 - Bootstrap stabilization and frontend wiring",
+        "# 2026-04-18 UTC"
+      ],
+      "mtime": 1776484439,
+      "size": 20134
+    },
+    {
+      "path": "PROGRESS_TESTS_AND_PR.md",
+      "title": "PROGRESS_TESTS_AND_PR",
+      "summary": "Progress report: Tests, PR, and durable fix",
+      "tags": [],
+      "headings": [],
+      "mtime": 1776514723,
+      "size": 1259
+    },
+    {
+      "path": "PR_DRAFT.md",
+      "title": "PR Draft: docs/restructure \u2014 Organize documentation into canonical workstreams",
+      "summary": "Branch: docs/restructure (local)",
+      "tags": [],
+      "headings": [],
+      "mtime": 1776464524,
+      "size": 4684
+    },
+    {
+      "path": "README.md",
+      "title": "README",
+      "summary": "Workforce Docs Catalog",
+      "tags": [],
+      "headings": [],
+      "mtime": 1777094696,
+      "size": 668
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/.copilot_frontend/current_prompt.md",
+      "title": "current_prompt",
+      "summary": "You are operating inside the Workforce frontend repository.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        ".copilot_frontend"
+      ],
+      "headings": [
+        "# Runtime context",
+        "# General rules",
+        "# Mode: bootstrap",
+        "# State update requirements"
+      ],
+      "mtime": 1776474435,
+      "size": 2214
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/.github/copilot-instructions.md",
+      "title": "copilot-instructions",
+      "summary": "For all frontend migration/rebuild sessions, read these files before making changes:",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        ".github"
+      ],
+      "headings": [
+        "# Frontend continuation rules",
+        "## Required operating behavior",
+        "## Session resume rule",
+        "## Continuation behavior",
+        "## Provenance tracing behavior",
+        "## Operational canonical artifact vs canonical maintained source"
+      ],
+      "mtime": 1776474435,
+      "size": 3081
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/PROGRESS_REPORT_FRONTEND.md",
+      "title": "Frontend Progress Report",
+      "summary": "2026-03-31 \u2014 Comparison complete; decision: adopt artifact-lineage.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421"
+      ],
+      "headings": [],
+      "mtime": 1776474435,
+      "size": 326
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/docs/ADMIN/COPILOT_FRONTEND_BOOTSTRAP_PROMPT.md",
+      "title": "COPILOT_FRONTEND_BOOTSTRAP_PROMPT",
+      "summary": "You are working inside the new frontend project for Workforce.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "docs",
+        "ADMIN"
+      ],
+      "headings": [
+        "# Primary objectives",
+        "# Related directories to inspect",
+        "# Mandatory output files",
+        "# Audit requirements",
+        "# Planning requirements",
+        "# Task queue requirements",
+        "# Progress report requirements",
+        "# State file requirements",
+        "# Copilot instruction update requirements",
+        "# Change execution rules",
+        "# Output style"
+      ],
+      "mtime": 1776474435,
+      "size": 5127
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/docs/ADMIN/frontend/CUTOVER_READINESS.md",
+      "title": "CUTOVER_READINESS",
+      "summary": "Cutover Readiness Assessment",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "docs",
+        "ADMIN",
+        "frontend"
+      ],
+      "headings": [],
+      "mtime": 1776474436,
+      "size": 3957
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/docs/ADMIN/frontend/E2E_OPERATOR_RUNBOOK.md",
+      "title": "Launch wrapper bound to localhost on port 8086 and log to file",
+      "summary": "E2E Operator Runbook \u2014 Wrapper-based browser-level smoke/E2E",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "docs",
+        "ADMIN",
+        "frontend"
+      ],
+      "headings": [],
+      "mtime": 1776474436,
+      "size": 4165
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/docs/ADMIN/frontend/FRONTEND_MASTER_PLAN.md",
+      "title": "Frontend Master Plan \u2014 Two-track approach",
+      "summary": "Updated: 2026-03-31T05:31:33Z (UTC)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "docs",
+        "ADMIN",
+        "frontend"
+      ],
+      "headings": [],
+      "mtime": 1776474436,
+      "size": 4462
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/docs/ADMIN/frontend/FRONTEND_RELOCATION_AUDIT.md",
+      "title": "Frontend Relocation Audit",
+      "summary": "Audit date: 2026-03-30T22:55:45Z",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "docs",
+        "ADMIN",
+        "frontend"
+      ],
+      "headings": [
+        "## Provenance confirmation (local evidence)"
+      ],
+      "mtime": 1776474436,
+      "size": 9029
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/docs/ADMIN/frontend/FRONTEND_RELOCATION_CATALOG.md",
+      "title": "Frontend Relocation Catalog",
+      "summary": "Summary of current frontend structure, important diffs, env and integration points.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "docs",
+        "ADMIN",
+        "frontend"
+      ],
+      "headings": [],
+      "mtime": 1776474436,
+      "size": 3397
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/docs/ADMIN/frontend/FRONTEND_TASK_QUEUE.md",
+      "title": "Frontend Task Queue (ordered, atomic tasks)",
+      "summary": "Updated: 2026-03-31T05:31:33Z (UTC)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "docs",
+        "ADMIN",
+        "frontend"
+      ],
+      "headings": [],
+      "mtime": 1776474436,
+      "size": 4831
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/docs/ADMIN/frontend/PROGRESS_REPORT_FRONTEND.md",
+      "title": "Progress Report \u2014 Frontend (append-only)",
+      "summary": "2026-03-30T20:58:49Z \u2014 Initial scan and documentation created - Inspected: /home/hn3t/workforce_frontend_app/app.py and docs/ADMIN/COPILOT_FRONTEND_BOOTSTRAP_PROMPT.md - Changed: created docs/ADMIN/frontend/{FRONTEND_RELOCATION_AUDIT.md, FRONTEND_MASTER_PLAN.md, FRONTEND_TASK_QUEUE.md, PROGRESS_REPORT_FRONTEND.md} and .copilot_frontend/state.json - Blocked: dist contents not inspected yet; fronten",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "docs",
+        "ADMIN",
+        "frontend"
+      ],
+      "headings": [],
+      "mtime": 1776474436,
+      "size": 27678
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/docs/ADMIN/frontend/QA-cutover-plan.md",
+      "title": "QA-cutover-plan",
+      "summary": "QA Cutover Plan \u2014 Canonical Build Validation",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "docs",
+        "ADMIN",
+        "frontend"
+      ],
+      "headings": [],
+      "mtime": 1776474436,
+      "size": 6143
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/docs/ADMIN/frontend/README.frontend-deploy.md",
+      "title": "Frontend Deployment README (operational canonical artifact)",
+      "summary": "This document records the operational release pipeline for the currently-deployed frontend artifact and provides explicit archive/restore/runbook steps. Do not run commands herein without following your site's change/maintenance window and backup procedures.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "docs",
+        "ADMIN",
+        "frontend"
+      ],
+      "headings": [],
+      "mtime": 1776474436,
+      "size": 6111
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/docs/ADMIN/frontend/ROLLBACK_TO_OPERATIONAL_ARTIFACT.md",
+      "title": "ROLLBACK_TO_OPERATIONAL_ARTIFACT",
+      "summary": "Rollback Procedure \u2014 Restore Operational Artifact",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "docs",
+        "ADMIN",
+        "frontend"
+      ],
+      "headings": [],
+      "mtime": 1776474436,
+      "size": 3763
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/docs/ADMIN/frontend/STAGING_PREVIEW_VALIDATION.md",
+      "title": "artifact produced in dist/",
+      "summary": "Staging / Local Preview Validation Plan \u2014 Canonical Build",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "docs",
+        "ADMIN",
+        "frontend"
+      ],
+      "headings": [],
+      "mtime": 1776474436,
+      "size": 5456
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/docs/ADMIN/frontend/artifact-diffs/e2e-summary.md",
+      "title": "e2e-summary",
+      "summary": "E2E run summary",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "docs",
+        "ADMIN",
+        "frontend",
+        "artifact-diffs"
+      ],
+      "headings": [],
+      "mtime": 1776474436,
+      "size": 1308
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/docs/ADMIN/frontend/artifact-diffs/route-validation-summary.md",
+      "title": "route-validation-summary",
+      "summary": "{\"status\":\"aborted\",\"reason\":\"browser-launch-failed\",\"error\":\"Browser process exited with signal SIGTRAP (unable to run headless shell). See docs/ADMIN/frontend/artifact-diffs/playwright-or-browser-test-log.txt for details.\"}",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "docs",
+        "ADMIN",
+        "frontend",
+        "artifact-diffs"
+      ],
+      "headings": [],
+      "mtime": 1776474436,
+      "size": 226
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/@puppeteer/browsers/README.md",
+      "title": "@puppeteer/browsers",
+      "summary": "Manage and launch browsers/drivers from a CLI or programmatically.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "@puppeteer",
+        "browsers"
+      ],
+      "headings": [
+        "# CLI",
+        "# Known limitations",
+        "# API"
+      ],
+      "mtime": 1776474436,
+      "size": 1129
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/@tootallnate/quickjs-emscripten/README.md",
+      "title": "quickjs-emscripten",
+      "summary": "Javascript/Typescript bindings for QuickJS, a modern Javascript interpreter, compiled to WebAssembly.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "@tootallnate",
+        "quickjs-emscripten"
+      ],
+      "headings": [
+        "# Usage",
+        "## Safely evaluate Javascript code",
+        "## Interfacing with the interpreter",
+        "### Runtime",
+        "## Memory Management",
+        "### Scope",
+        "### `Lifetime.consume(fn)`",
+        "## Exposing APIs",
+        "### Promises",
+        "### Asyncify",
+        "#### Async module loader",
+        "#### Async on host, sync in QuickJS",
+        "## Testing your code",
+        "## Debugging",
+        "## More Documentation",
+        "# Background",
+        "# Status & Roadmap",
+        "# Related",
+        "# Developing",
+        "## The C parts",
+        "## The Typescript parts",
+        "## Yarn updates"
+      ],
+      "mtime": 1776474438,
+      "size": 23411
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/@types/node/README.md",
+      "title": "Installation",
+      "summary": "> `npm install --save @types/node`",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "@types",
+        "node"
+      ],
+      "headings": [
+        "## Additional Details"
+      ],
+      "mtime": 1776474438,
+      "size": 1582
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/@types/yauzl/README.md",
+      "title": "Installation",
+      "summary": "> `npm install --save @types/yauzl`",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "@types",
+        "yauzl"
+      ],
+      "headings": [
+        "## Additional Details"
+      ],
+      "mtime": 1776474439,
+      "size": 513
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/agent-base/README.md",
+      "title": "README",
+      "summary": "agent-base ==========",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "agent-base"
+      ],
+      "headings": [
+        "## Turn a function into an [`http.Agent`][http.Agent] instance",
+        "### Some subclasses:"
+      ],
+      "mtime": 1776474439,
+      "size": 2459
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/ansi-regex/readme.md",
+      "title": "ansi-regex",
+      "summary": "> Regular expression for matching [ANSI escape codes](https://en.wikipedia.org/wiki/ANSI_escape_code)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "ansi-regex"
+      ],
+      "headings": [
+        "# Install",
+        "# Usage",
+        "# API",
+        "## ansiRegex(options?)",
+        "### options",
+        "#### onlyFirst",
+        "# FAQ",
+        "## Why do you test for codes not in the ECMA 48 standard?",
+        "# Maintainers"
+      ],
+      "mtime": 1776474439,
+      "size": 2565
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/ansi-styles/readme.md",
+      "title": "ansi-styles [![Build Status](https://travis-ci.org/chalk/ansi-styles.svg?branch=master)](https://travis-ci.org/chalk/ansi-styles)",
+      "summary": "> [ANSI escape codes](https://en.wikipedia.org/wiki/ANSI_escape_code#Colors_and_Styles) for styling strings in the terminal",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "ansi-styles"
+      ],
+      "headings": [
+        "# Install",
+        "# Usage",
+        "# API",
+        "# Styles",
+        "## Modifiers",
+        "## Colors",
+        "## Background colors",
+        "# Advanced usage",
+        "##### Example",
+        "##### Example",
+        "# [256 / 16 million (TrueColor) support](https://gist.github.com/XVilka/8346728)",
+        "# Related",
+        "# Maintainers",
+        "# For enterprise"
+      ],
+      "mtime": 1776474440,
+      "size": 4327
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/ast-types/README.md",
+      "title": "AST Types ![CI](https://github.com/benjamn/ast-types/workflows/CI/badge.svg)",
+      "summary": "This module provides an efficient, modular, [Esprima](https://github.com/ariya/esprima)-compatible implementation of the [abstract syntax tree](http://en.wikipedia.org/wiki/Abstract_syntax_tree) type hierarchy pioneered by the [Mozilla Parser API](https://developer.mozilla.org/en-US/docs/SpiderMonkey/Parser_API).",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "ast-types"
+      ],
+      "headings": [],
+      "mtime": 1776474440,
+      "size": 16825
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/b4a/README.md",
+      "title": "Buffer for Array",
+      "summary": "Buffer for Array (B4A) provides a set of functions for bridging the gap between the Node.js `Buffer` class and the `Uint8Array` class. A browser compatibility layer is also included, making it possible to use B4A in both Node.js and browsers without having to worry about whether you're dealing with buffers or typed arrays.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "b4a"
+      ],
+      "headings": [
+        "# Installation",
+        "## React Native",
+        "# API",
+        "### `b4a.isBuffer(value)`",
+        "### `b4a.isEncoding(encoding)`",
+        "### `b4a.alloc(size[, fill[, encoding]])`",
+        "### `b4a.allocUnsafe(size)`",
+        "### `b4a.allocUnsafeSlow(size)`",
+        "### `b4a.byteLength(string)`",
+        "### `b4a.compare(buf1, buf2)`",
+        "### `b4a.concat(buffers[, totalLength])`",
+        "### `b4a.copy(source, target[, targetStart[, sourceStart[, sourceEnd]]])`",
+        "### `b4a.equals(buf1, buf2)`",
+        "### `b4a.fill(buffer, value[, offset[, end]][, encoding])`",
+        "### `b4a.from(array)`",
+        "### `b4a.from(arrayBuffer[, byteOffset[, length]])`",
+        "### `b4a.from(buffer)`",
+        "### `b4a.from(string[, encoding])`",
+        "### `b4a.includes(buffer, value[, byteOffset][, encoding])`",
+        "### `b4a.indexOf(buffer, value[, byteOffset][, encoding])`",
+        "### `b4a.lastIndexOf(buffer, value[, byteOffset][, encoding])`",
+        "### `b4a.swap16(buffer)`",
+        "### `b4a.swap32(buffer)`",
+        "### `b4a.swap64(buffer)`",
+        "### `b4a.toBuffer(buffer)`",
+        "### `b4a.toString(buffer, [encoding[, start[, end]]])`",
+        "### `b4a.write(buffer, string[, offset[, length]][, encoding])`",
+        "### `b4a.writeDoubleLE(buffer, value[, offset])`",
+        "### `b4a.writeFloatLE(buffer, value[, offset])`",
+        "### `b4a.writeUInt32LE(buffer, value[, offset])`",
+        "### `b4a.writeInt32LE(buffer, value[, offset])`",
+        "### `b4a.readDoubleLE(buffer[, offset])`",
+        "### `b4a.readFloatLE(buffer[, offset])`",
+        "### `b4a.readUInt32LE(buffer[, offset])`",
+        "### `b4a.readInt32LE(buffer[, offset])`",
+        "# License"
+      ],
+      "mtime": 1776474440,
+      "size": 4450
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/bare-events/README.md",
+      "title": "bare-events",
+      "summary": "Event emitters for JavaScript.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "bare-events"
+      ],
+      "headings": [
+        "# Usage",
+        "# License"
+      ],
+      "mtime": 1776474440,
+      "size": 280
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/bare-fs/README.md",
+      "title": "bare-fs",
+      "summary": "Native file system operations for Javascript.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "bare-fs"
+      ],
+      "headings": [
+        "# Usage",
+        "# License"
+      ],
+      "mtime": 1776474440,
+      "size": 354
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/bare-os/README.md",
+      "title": "bare-os",
+      "summary": "Operating system utilities for Javascript.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "bare-os"
+      ],
+      "headings": [
+        "# License"
+      ],
+      "mtime": 1776474441,
+      "size": 101
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/bare-path/README.md",
+      "title": "bare-path",
+      "summary": "Path manipulation library for JavaScript.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "bare-path"
+      ],
+      "headings": [
+        "# Usage",
+        "# License"
+      ],
+      "mtime": 1776474441,
+      "size": 225
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/bare-stream/README.md",
+      "title": "bare-stream",
+      "summary": "Streaming data for JavaScript.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "bare-stream"
+      ],
+      "headings": [
+        "# API",
+        "# License"
+      ],
+      "mtime": 1776474441,
+      "size": 150
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/bare-url/README.md",
+      "title": "bare-url",
+      "summary": "WHATWG URL implementation for JavaScript.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "bare-url"
+      ],
+      "headings": [
+        "# Usage",
+        "# License"
+      ],
+      "mtime": 1776474441,
+      "size": 211
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/base64-js/README.md",
+      "title": "README",
+      "summary": "base64-js =========",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "base64-js"
+      ],
+      "headings": [
+        "# install",
+        "# methods",
+        "# license"
+      ],
+      "mtime": 1776474442,
+      "size": 1143
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/basic-ftp/README.md",
+      "title": "Basic FTP",
+      "summary": "[![npm version](https://img.shields.io/npm/v/basic-ftp.svg)](https://www.npmjs.com/package/basic-ftp) [![npm downloads](https://img.shields.io/npm/dw/basic-ftp)](https://www.npmjs.com/package/basic-ftp) [![Node.js CI](https://github.com/patrickjuchli/basic-ftp/actions/workflows/nodejs.yml/badge.svg)](https://github.com/patrickjuchli/basic-ftp/actions/workflows/nodejs.yml)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "basic-ftp"
+      ],
+      "headings": [
+        "# Advisory",
+        "# Dependencies",
+        "# Installation",
+        "# Usage",
+        "# Client API",
+        "# Transfer Progress",
+        "# Error Handling",
+        "# Logging",
+        "# Static Types",
+        "# Extending the library",
+        "## Client",
+        "## FTPContext",
+        "# Acknowledgment"
+      ],
+      "mtime": 1776474442,
+      "size": 12672
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/buffer-crc32/README.md",
+      "title": "buffer-crc32",
+      "summary": "[![Build Status](https://secure.travis-ci.org/brianloveswords/buffer-crc32.png?branch=master)](http://travis-ci.org/brianloveswords/buffer-crc32)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "buffer-crc32"
+      ],
+      "headings": [],
+      "mtime": 1776474442,
+      "size": 1458
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/buffer/AUTHORS.md",
+      "title": "Authors",
+      "summary": "- Romain Beauxis (toots@rastageeks.org) - Tobias Koppers (tobias.koppers@googlemail.com) - Janus (ysangkok@gmail.com) - Rainer Dreyer (rdrey1@gmail.com) - To\u0303nis Tiigi (tonistiigi@gmail.com) - James Halliday (mail@substack.net) - Michael Williamson (mike@zwobble.org) - elliottcable (github@elliottcable.name) - rafael (rvalle@livelens.net) - Andrew Kelley (superjoe30@gmail.com) - Andreas Madsen (am",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "buffer"
+      ],
+      "headings": [
+        "### Ordered by first contribution.",
+        "### Generated by bin/update-authors.sh."
+      ],
+      "mtime": 1776474442,
+      "size": 2672
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/buffer/README.md",
+      "title": "buffer [![travis][travis-image]][travis-url] [![npm][npm-image]][npm-url] [![downloads][downloads-image]][downloads-url] [![javascript style guide][standard-image]][standard-url]",
+      "summary": "[travis-image]: https://img.shields.io/travis/feross/buffer/master.svg [travis-url]: https://travis-ci.org/feross/buffer [npm-image]: https://img.shields.io/npm/v/buffer.svg [npm-url]: https://npmjs.org/package/buffer [downloads-image]: https://img.shields.io/npm/dm/buffer.svg [downloads-url]: https://npmjs.org/package/buffer [standard-image]: https://img.shields.io/badge/code_style-standard-brigh",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "buffer"
+      ],
+      "headings": [
+        "### The buffer module from [node.js](https://nodejs.org/), for the browser.",
+        "# features",
+        "# install",
+        "# usage",
+        "# how does it work?",
+        "# tracking the latest node api",
+        "# related packages",
+        "# conversion packages",
+        "## convert typed array to buffer",
+        "## convert buffer to typed array",
+        "## convert blob to buffer",
+        "## convert buffer to blob",
+        "## convert arraybuffer to buffer",
+        "## convert buffer to arraybuffer",
+        "# performance",
+        "## Chrome 38",
+        "## Firefox 33",
+        "## Safari 8",
+        "## Node 0.11.14",
+        "## iojs 1.8.1",
+        "# Testing the project",
+        "# JavaScript Standard Style",
+        "# credit",
+        "# Security Policies and Procedures",
+        "# license"
+      ],
+      "mtime": 1776474442,
+      "size": 17300
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/chromium-bidi/README.md",
+      "title": "WebDriver BiDi for Chromium [![chromium-bidi on npm](https://img.shields.io/npm/v/chromium-bidi)](https://www.npmjs.com/package/chromium-bidi)",
+      "summary": "![E2E Tests](https://github.com/GoogleChromeLabs/chromium-bidi/actions/workflows/e2e.yml/badge.svg) ![Unit Tests](https://github.com/GoogleChromeLabs/chromium-bidi/actions/workflows/unit.yml/badge.svg) ![WPT Tests](https://github.com/GoogleChromeLabs/chromium-bidi/actions/workflows/wpt.yml/badge.svg)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "chromium-bidi"
+      ],
+      "headings": [
+        "# CI status",
+        "# BiDi+",
+        "## Command `cdp.sendCommand`",
+        "## Command `cdp.getSession`",
+        "## Events `cdp`",
+        "## Field `channel`",
+        "# Dev Setup",
+        "## `npm`",
+        "## `cargo`",
+        "## pre-commit.com integration",
+        "## Starting WebDriver BiDi Server",
+        "## Starting on Linux and Mac",
+        "## Running with in other project",
+        "# Running",
+        "## Unit tests",
+        "## E2E tests",
+        "### Installation",
+        "### Running",
+        "### Updating snapshots",
+        "## Local http server",
+        "## Examples",
+        "# WPT (Web Platform Tests)",
+        "## Check out and setup WPT",
+        "### 1. Check out WPT",
+        "### 2. Go to the WPT folder",
+        "### 3. Set up virtualenv",
+        "### 4. Setup `hosts` file",
+        "#### 4.a On Linux, macOS or other UNIX-like system",
+        "#### 4.b On **Windows**",
+        "### 5. Set `BROWSER_BIN`",
+        "## Run WPT tests",
+        "### 1. Make sure you have Chrome Dev installed",
+        "### 2. Build Chromedriver BiDi",
+        "### 3. Run",
+        "## Update WPT expectations if needed",
+        "# How does it work?",
+        "# Contributing",
+        "## Publish new `npm` release",
+        "### Automatic release",
+        "### Manual release",
+        "### Roll into Chromium"
+      ],
+      "mtime": 1776474442,
+      "size": 11538
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/cliui/CHANGELOG.md",
+      "title": "Change Log",
+      "summary": "All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "cliui"
+      ],
+      "headings": [
+        "# [8.0.1](https://github.com/yargs/cliui/compare/v8.0.0...v8.0.1) (2022-10-01)",
+        "## Bug Fixes",
+        "# [8.0.0](https://github.com/yargs/cliui/compare/v7.0.4...v8.0.0) (2022-09-30)",
+        "## \u26a0 BREAKING CHANGES",
+        "## Bug Fixes",
+        "## [7.0.4](https://www.github.com/yargs/cliui/compare/v7.0.3...v7.0.4) (2020-11-08)",
+        "## Bug Fixes",
+        "## [7.0.3](https://www.github.com/yargs/cliui/compare/v7.0.2...v7.0.3) (2020-10-16)",
+        "## Bug Fixes",
+        "## [7.0.2](https://www.github.com/yargs/cliui/compare/v7.0.1...v7.0.2) (2020-10-14)",
+        "## Bug Fixes",
+        "## [7.0.1](https://www.github.com/yargs/cliui/compare/v7.0.0...v7.0.1) (2020-08-16)",
+        "## Bug Fixes",
+        "# [7.0.0](https://www.github.com/yargs/cliui/compare/v6.0.0...v7.0.0) (2020-08-16)",
+        "## \u26a0 BREAKING CHANGES",
+        "## Build System",
+        "## Code Refactoring",
+        "# [6.0.0](https://www.github.com/yargs/cliui/compare/v5.0.0...v6.0.0) (2019-11-10)",
+        "## \u26a0 BREAKING CHANGES",
+        "## Code Refactoring",
+        "# [5.0.0](https://github.com/yargs/cliui/compare/v4.1.0...v5.0.0) (2019-04-10)",
+        "## Bug Fixes",
+        "## BREAKING CHANGES",
+        "# [4.1.0](https://github.com/yargs/cliui/compare/v4.0.0...v4.1.0) (2018-04-23)",
+        "## Features",
+        "# [4.0.0](https://github.com/yargs/cliui/compare/v3.2.0...v4.0.0) (2017-12-18)",
+        "## Bug Fixes",
+        "## Chores",
+        "## Features",
+        "## BREAKING CHANGES",
+        "# [3.2.0](https://github.com/yargs/cliui/compare/v3.1.2...v3.2.0) (2016-04-11)",
+        "## Bug Fixes",
+        "## Features"
+      ],
+      "mtime": 1776474445,
+      "size": 4572
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/cliui/README.md",
+      "title": "cliui",
+      "summary": "![ci](https://github.com/yargs/cliui/workflows/ci/badge.svg) [![NPM version](https://img.shields.io/npm/v/cliui.svg)](https://www.npmjs.com/package/cliui) [![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-1.0.0-yellow.svg)](https://conventionalcommits.org) ![nycrc config on GitHub](https://img.shields.io/nycrc/yargs/cliui)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "cliui"
+      ],
+      "headings": [
+        "# Example",
+        "# Deno/ESM Support",
+        "# Layout DSL",
+        "# Methods",
+        "## cliui({width: integer})",
+        "## cliui({wrap: boolean})",
+        "## cliui.div(column, column, column)",
+        "## cliui.span(column, column, column)",
+        "## cliui.resetOutput()"
+      ],
+      "mtime": 1776474445,
+      "size": 2998
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/color-convert/CHANGELOG.md",
+      "title": "1.0.0 - 2016-01-07",
+      "summary": "- Removed: unused speed test - Added: Automatic routing between previously unsupported conversions ([#27](https://github.com/Qix-/color-convert/pull/27)) - Removed: `xxx2xxx()` and `xxx2xxxRaw()` functions ([#27](https://github.com/Qix-/color-convert/pull/27)) - Removed: `convert()` class ([#27](https://github.com/Qix-/color-convert/pull/27)) - Changed: all functions to lookup dictionary ([#27](ht",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "color-convert"
+      ],
+      "headings": [],
+      "mtime": 1776474445,
+      "size": 1417
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/color-convert/README.md",
+      "title": "color-convert",
+      "summary": "[![Build Status](https://travis-ci.org/Qix-/color-convert.svg?branch=master)](https://travis-ci.org/Qix-/color-convert)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "color-convert"
+      ],
+      "headings": [
+        "## Arrays",
+        "# Routing"
+      ],
+      "mtime": 1776474445,
+      "size": 2853
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/color-name/README.md",
+      "title": "README",
+      "summary": "A JSON with color names and its values. Based on http://dev.w3.org/csswg/css-color/#named-colors.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "color-name"
+      ],
+      "headings": [],
+      "mtime": 1776474445,
+      "size": 384
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/cross-fetch/CHANGELOG.md",
+      "title": "Changelog",
+      "summary": "All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "cross-fetch"
+      ],
+      "headings": [
+        "# [4.0.0](https://github.com/lquixada/cross-fetch/compare/v4.0.0-alpha.13...v4.0.0) (2023-07-03)"
+      ],
+      "mtime": 1776474445,
+      "size": 287
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/cross-fetch/README.md",
+      "title": "README",
+      "summary": "cross-fetch<br> [![NPM Version](https://img.shields.io/npm/v/cross-fetch.svg?branch=main)](https://www.npmjs.com/package/cross-fetch) [![Downloads Per Week](https://img.shields.io/npm/dw/cross-fetch.svg?color=blue)](https://www.npmjs.com/package/cross-fetch) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT) [![CI](https://github.com/lquixada/",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "cross-fetch"
+      ],
+      "headings": [
+        "# Table of Contents",
+        "# Install",
+        "# Usage",
+        "# Demo & API",
+        "# FAQ",
+        "### Yet another fetch library?",
+        "### Why polyfill might not be a good idea?",
+        "### How does cross-fetch work?",
+        "# Who's Using It?",
+        "# Thanks",
+        "# License",
+        "# Author"
+      ],
+      "mtime": 1776474445,
+      "size": 5959
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/data-uri-to-buffer/README.md",
+      "title": "README",
+      "summary": "data-uri-to-buffer ==================",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "data-uri-to-buffer"
+      ],
+      "headings": [
+        "## Create an ArrayBuffer instance from a [Data URI][rfc] string",
+        "## dataUriToBuffer(uri: string | URL) \u2192 ParsedDataURI"
+      ],
+      "mtime": 1776474445,
+      "size": 1782
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/debug/README.md",
+      "title": "debug",
+      "summary": "[![Build Status](https://travis-ci.org/debug-js/debug.svg?branch=master)](https://travis-ci.org/debug-js/debug)  [![Coverage Status](https://coveralls.io/repos/github/debug-js/debug/badge.svg?branch=master)](https://coveralls.io/github/debug-js/debug?branch=master)  [![Slack](https://visionmedia-community-slackin.now.sh/badge.svg)](https://visionmedia-community-slackin.now.sh/) [![OpenCollective](",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "debug"
+      ],
+      "headings": [
+        "# Installation",
+        "# Usage",
+        "### Windows command prompt notes",
+        "#### CMD",
+        "#### PowerShell (VS Code default)",
+        "# Namespace Colors",
+        "### Node.js",
+        "### Web Browser",
+        "# Millisecond diff",
+        "# Conventions",
+        "# Wildcards",
+        "# Environment Variables",
+        "# Formatters",
+        "## Custom formatters",
+        "# Browser Support",
+        "# Output streams",
+        "# Extend",
+        "# Set dynamically",
+        "# Checking whether a debug target is enabled",
+        "# Usage in child processes",
+        "# Authors",
+        "# Backers",
+        "# Sponsors",
+        "# License"
+      ],
+      "mtime": 1776474445,
+      "size": 22496
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/degenerator/README.md",
+      "title": "README",
+      "summary": "degenerator ===========",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "degenerator"
+      ],
+      "headings": [
+        "## Compiles sync functions into async functions",
+        "## degenerator(code: string, names: Array<string|RegExp>): String"
+      ],
+      "mtime": 1776474445,
+      "size": 3486
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/devtools-protocol/README.md",
+      "title": "devtools-protocol [![devtools-protocol on npm](https://img.shields.io/npm/v/devtools-protocol)](https://www.npmjs.com/package/devtools-protocol)",
+      "summary": ":warning: This repository is related to Chrome DevTools Protocol, but does not track issues regarding its definition or implementation. If you want to file an issue for the Chrome DevTools Protocol, please open an issue on https://crbug.com under [`component: Platform>DevTools>Platform`](https://bugs.chromium.org/p/chromium/issues/entry?components=Platform%3EDevTools%3EPlatform).",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "devtools-protocol"
+      ],
+      "headings": [],
+      "mtime": 1776474446,
+      "size": 1326
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/emoji-regex/README.md",
+      "title": "emoji-regex [![Build status](https://travis-ci.org/mathiasbynens/emoji-regex.svg?branch=master)](https://travis-ci.org/mathiasbynens/emoji-regex)",
+      "summary": "_emoji-regex_ offers a regular expression to match all emoji symbols (including textual representations of emoji) as per the Unicode Standard.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "emoji-regex"
+      ],
+      "headings": [
+        "# Installation",
+        "# Author",
+        "# License"
+      ],
+      "mtime": 1776474446,
+      "size": 2691
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/end-of-stream/README.md",
+      "title": "end-of-stream",
+      "summary": "A node module that calls a callback when a readable/writable/duplex stream has completed or failed.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "end-of-stream"
+      ],
+      "headings": [
+        "# Usage",
+        "# License",
+        "# Related"
+      ],
+      "mtime": 1776474446,
+      "size": 1701
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/escalade/readme.md",
+      "title": "escalade [![CI](https://github.com/lukeed/escalade/workflows/CI/badge.svg)](https://github.com/lukeed/escalade/actions) [![licenses](https://licenses.dev/b/npm/escalade)](https://licenses.dev/npm/escalade) [![codecov](https://badgen.now.sh/codecov/c/github/lukeed/escalade)](https://codecov.io/gh/lukeed/escalade)",
+      "summary": "> A tiny (183B to 210B) and [fast](#benchmarks) utility to ascend parent directories",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "escalade"
+      ],
+      "headings": [
+        "# Install",
+        "# Modes",
+        "### \"async\"",
+        "### \"sync\"",
+        "# Usage",
+        "# API",
+        "## escalade(input, callback)",
+        "### input",
+        "### callback",
+        "# Benchmarks",
+        "# Deno",
+        "# Related",
+        "# License"
+      ],
+      "mtime": 1776474446,
+      "size": 6993
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/escodegen/README.md",
+      "title": "README",
+      "summary": "[![npm version](https://badge.fury.io/js/escodegen.svg)](http://badge.fury.io/js/escodegen) [![Build Status](https://secure.travis-ci.org/estools/escodegen.svg)](http://travis-ci.org/estools/escodegen) [![Dependency Status](https://david-dm.org/estools/escodegen.svg)](https://david-dm.org/estools/escodegen) [![devDependency Status](https://david-dm.org/estools/escodegen/dev-status.svg)](https://da",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "escodegen"
+      ],
+      "headings": [
+        "# Escodegen",
+        "## Install",
+        "## Usage",
+        "## Building browser bundle / minified browser bundle",
+        "## License",
+        "### Escodegen"
+      ],
+      "mtime": 1776474446,
+      "size": 3287
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/esprima/README.md",
+      "title": "README",
+      "summary": "[![NPM version](https://img.shields.io/npm/v/esprima.svg)](https://www.npmjs.com/package/esprima) [![npm download](https://img.shields.io/npm/dm/esprima.svg)](https://www.npmjs.com/package/esprima) [![Build Status](https://img.shields.io/travis/jquery/esprima/master.svg)](https://travis-ci.org/jquery/esprima) [![Coverage Status](https://img.shields.io/codecov/c/github/jquery/esprima/master.svg)](h",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "esprima"
+      ],
+      "headings": [
+        "## Features",
+        "## API"
+      ],
+      "mtime": 1776474446,
+      "size": 2427
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/estraverse/README.md",
+      "title": "README",
+      "summary": "Estraverse ([estraverse](http://github.com/estools/estraverse)) is [ECMAScript](http://www.ecma-international.org/publications/standards/Ecma-262.htm) traversal functions from [esmangle project](http://github.com/estools/esmangle).",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "estraverse"
+      ],
+      "headings": [
+        "## Estraverse [![Build Status](https://secure.travis-ci.org/estools/estraverse.svg)](http://travis-ci.org/estools/estraverse)",
+        "## Documentation",
+        "## Example Usage",
+        "## License"
+      ],
+      "mtime": 1776474446,
+      "size": 4865
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/esutils/README.md",
+      "title": "README",
+      "summary": "esutils ([esutils](http://github.com/estools/esutils)) is utility box for ECMAScript language tools.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "esutils"
+      ],
+      "headings": [
+        "## esutils [![Build Status](https://secure.travis-ci.org/estools/esutils.svg)](http://travis-ci.org/estools/esutils)",
+        "## API",
+        "## ast",
+        "### ast.isExpression(node)",
+        "### ast.isStatement(node)",
+        "### ast.isIterationStatement(node)",
+        "### ast.isSourceElement(node)",
+        "### ast.trailingStatement(node)",
+        "### ast.isProblematicIfStatement(node)",
+        "## code",
+        "### code.isDecimalDigit(code)",
+        "### code.isHexDigit(code)",
+        "### code.isOctalDigit(code)",
+        "### code.isWhiteSpace(code)",
+        "### code.isLineTerminator(code)",
+        "### code.isIdentifierStart(code)",
+        "### code.isIdentifierPart(code)",
+        "## keyword",
+        "### keyword.isKeywordES5(id, strict)",
+        "### keyword.isKeywordES6(id, strict)",
+        "### keyword.isReservedWordES5(id, strict)",
+        "### keyword.isReservedWordES6(id, strict)",
+        "### keyword.isRestrictedWord(id)",
+        "### keyword.isIdentifierNameES5(id)",
+        "### keyword.isIdentifierNameES6(id)",
+        "### keyword.isIdentifierES5(id, strict)",
+        "### keyword.isIdentifierES6(id, strict)",
+        "## License"
+      ],
+      "mtime": 1776474446,
+      "size": 6828
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/events-universal/README.md",
+      "title": "events-universal",
+      "summary": "Universal wrapper for the Node.js `events` module.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "events-universal"
+      ],
+      "headings": [
+        "# Usage",
+        "# License"
+      ],
+      "mtime": 1776474446,
+      "size": 197
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/extract-zip/readme.md",
+      "title": "extract-zip",
+      "summary": "Unzip written in pure JavaScript. Extracts a zip into a directory. Available as a library or a command line program.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "extract-zip"
+      ],
+      "headings": [
+        "# Installation",
+        "# JS API",
+        "## Options",
+        "# CLI Usage"
+      ],
+      "mtime": 1776474446,
+      "size": 1635
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/fast-fifo/README.md",
+      "title": "fast-fifo",
+      "summary": "A fast fifo implementation similar to the one powering nextTick in Node.js core",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "fast-fifo"
+      ],
+      "headings": [
+        "# Usage",
+        "# API",
+        "### `q = new FIFO()`",
+        "### `q.push(value)`",
+        "### `value = q.shift()`",
+        "### `q.clear()`",
+        "### `bool = q.isEmpty()`",
+        "### `value = q.peek()`",
+        "### `len = q.length`",
+        "# Benchmarks",
+        "# License"
+      ],
+      "mtime": 1776474447,
+      "size": 1464
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/fd-slicer/CHANGELOG.md",
+      "title": "CHANGELOG",
+      "summary": "* use `setImmediate` instead of `nextTick`",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "fd-slicer"
+      ],
+      "headings": [
+        "## 1.0.1",
+        "## 1.0.0",
+        "## 0.4.0",
+        "## 0.3.2",
+        "## 0.3.1",
+        "## 0.3.0",
+        "## 0.2.1",
+        "## 0.2.0",
+        "## 0.1.0",
+        "## 0.0.2",
+        "## 0.0.1"
+      ],
+      "mtime": 1776474447,
+      "size": 911
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/fd-slicer/README.md",
+      "title": "fd-slicer",
+      "summary": "[![Build Status](https://travis-ci.org/andrewrk/node-fd-slicer.svg?branch=master)](https://travis-ci.org/andrewrk/node-fd-slicer)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "fd-slicer"
+      ],
+      "headings": [
+        "# Usage",
+        "# API Documentation",
+        "## fdSlicer.createFromFd(fd, [options])",
+        "## fdSlicer.createFromBuffer(buffer, [options])",
+        "### Properties",
+        "#### fd",
+        "### Methods",
+        "#### createReadStream(options)",
+        "#### createWriteStream(options)",
+        "#### read(buffer, offset, length, position, callback)",
+        "#### write(buffer, offset, length, position, callback)",
+        "#### ref()",
+        "#### unref()",
+        "### Events",
+        "#### 'error'",
+        "#### 'close'"
+      ],
+      "mtime": 1776474447,
+      "size": 6713
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/get-caller-file/LICENSE.md",
+      "title": "LICENSE",
+      "summary": "ISC License (ISC) Copyright 2018 Stefan Penner",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "get-caller-file"
+      ],
+      "headings": [],
+      "mtime": 1776474447,
+      "size": 745
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/get-caller-file/README.md",
+      "title": "get-caller-file",
+      "summary": "[![Build Status](https://travis-ci.org/stefanpenner/get-caller-file.svg?branch=master)](https://travis-ci.org/stefanpenner/get-caller-file) [![Build status](https://ci.appveyor.com/api/projects/status/ol2q94g1932cy14a/branch/master?svg=true)](https://ci.appveyor.com/project/embercli/get-caller-file/branch/master)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "get-caller-file"
+      ],
+      "headings": [
+        "# Installation",
+        "# Usage",
+        "# Options:"
+      ],
+      "mtime": 1776474447,
+      "size": 1068
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/get-stream/readme.md",
+      "title": "get-stream [![Build Status](https://travis-ci.com/sindresorhus/get-stream.svg?branch=master)](https://travis-ci.com/github/sindresorhus/get-stream)",
+      "summary": "> Get a stream as a string, buffer, or array",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "get-stream"
+      ],
+      "headings": [
+        "# Install",
+        "# Usage",
+        "# API",
+        "## getStream(stream, options?)",
+        "### options",
+        "#### encoding",
+        "#### maxBuffer",
+        "## getStream.buffer(stream, options?)",
+        "## getStream.array(stream, options?)",
+        "# Errors",
+        "# FAQ",
+        "## How is this different from [`concat-stream`](https://github.com/maxogden/concat-stream)?",
+        "# Related"
+      ],
+      "mtime": 1776474447,
+      "size": 4332
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/get-uri/README.md",
+      "title": "README",
+      "summary": "get-uri =======",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "get-uri"
+      ],
+      "headings": [
+        "## Returns a `stream.Readable` from a URI string",
+        "## getUri(uri: string | URL, options?: Object]): Promise<Readable>"
+      ],
+      "mtime": 1776474447,
+      "size": 3882
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/http-proxy-agent/README.md",
+      "title": "README",
+      "summary": "http-proxy-agent ================",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "http-proxy-agent"
+      ],
+      "headings": [
+        "## An HTTP(s) proxy `http.Agent` implementation for HTTP",
+        "## new HttpProxyAgent(proxy: string | URL, options?: HttpProxyAgentOptions)"
+      ],
+      "mtime": 1776474447,
+      "size": 1365
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/https-proxy-agent/README.md",
+      "title": "README",
+      "summary": "https-proxy-agent ================",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "https-proxy-agent"
+      ],
+      "headings": [
+        "## An HTTP(s) proxy `http.Agent` implementation for HTTPS",
+        "### `https` module example",
+        "### `ws` WebSocket connection example",
+        "## new HttpsProxyAgent(proxy: string | URL, options?: HttpsProxyAgentOptions)"
+      ],
+      "mtime": 1776474447,
+      "size": 2172
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/ieee754/README.md",
+      "title": "ieee754 [![travis][travis-image]][travis-url] [![npm][npm-image]][npm-url] [![downloads][downloads-image]][downloads-url] [![javascript style guide][standard-image]][standard-url]",
+      "summary": "[travis-image]: https://img.shields.io/travis/feross/ieee754/master.svg [travis-url]: https://travis-ci.org/feross/ieee754 [npm-image]: https://img.shields.io/npm/v/ieee754.svg [npm-url]: https://npmjs.org/package/ieee754 [downloads-image]: https://img.shields.io/npm/dm/ieee754.svg [downloads-url]: https://npmjs.org/package/ieee754 [standard-image]: https://img.shields.io/badge/code_style-standard",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "ieee754"
+      ],
+      "headings": [
+        "## Read/write IEEE754 floating point numbers from/to a Buffer or array-like object.",
+        "# install",
+        "# methods",
+        "# what is ieee754?",
+        "# license"
+      ],
+      "mtime": 1776474447,
+      "size": 1651
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/ip-address/README.md",
+      "title": "README",
+      "summary": "[![CircleCI](https://dl.circleci.com/status-badge/img/circleci/9fJmTZfn8d8p7GtVt688PY/JjriGjhcxBD6zYKygMZaet/tree/master.svg?style=svg&circle-token=7baede7efd3db5f1f25fb439e97d5f695ff76318)](https://dl.circleci.com/status-badge/redirect/circleci/9fJmTZfn8d8p7GtVt688PY/JjriGjhcxBD6zYKygMZaet/tree/master) [![codecov]](https://codecov.io/github/beaugunderson/ip-address?branch=master) [![downloads]](h",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "ip-address"
+      ],
+      "headings": [
+        "# ip-address",
+        "## Upgrading from 9.x to 10.x",
+        "### Breaking changes",
+        "## Documentation",
+        "## Examples",
+        "## Features",
+        "## Used by"
+      ],
+      "mtime": 1776474447,
+      "size": 4755
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/is-fullwidth-code-point/readme.md",
+      "title": "is-fullwidth-code-point [![Build Status](https://travis-ci.org/sindresorhus/is-fullwidth-code-point.svg?branch=master)](https://travis-ci.org/sindresorhus/is-fullwidth-code-point)",
+      "summary": "> Check if the character represented by a given [Unicode code point](https://en.wikipedia.org/wiki/Code_point) is [fullwidth](https://en.wikipedia.org/wiki/Halfwidth_and_fullwidth_forms)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "is-fullwidth-code-point"
+      ],
+      "headings": [
+        "# Install",
+        "# Usage",
+        "# API",
+        "## isFullwidthCodePoint(codePoint)",
+        "### codePoint",
+        "# License"
+      ],
+      "mtime": 1776474448,
+      "size": 843
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/lru-cache/README.md",
+      "title": "lru-cache",
+      "summary": "A cache object that deletes the least-recently-used items.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "lru-cache"
+      ],
+      "headings": [
+        "# Installation",
+        "# Usage",
+        "# Options",
+        "## `max`",
+        "## `maxSize`",
+        "## `maxEntrySize`",
+        "## `sizeCalculation`",
+        "## `fetchMethod`",
+        "## `fetchContext`",
+        "## `noDeleteOnFetchRejection`",
+        "## `allowStaleOnFetchRejection`",
+        "## `allowStaleOnFetchAbort`",
+        "## `ignoreFetchAbort`",
+        "## `dispose`",
+        "## `disposeAfter`",
+        "## `noDisposeOnSet`",
+        "## `ttl`",
+        "## `noUpdateTTL`",
+        "## `ttlResolution`",
+        "## `ttlAutopurge`",
+        "## `allowStale`",
+        "## `noDeleteOnStaleGet`",
+        "## `updateAgeOnGet`",
+        "## `updateAgeOnHas`",
+        "# API",
+        "## `new LRUCache(options)`",
+        "## `cache.max`, `cache.maxSize`, `cache.allowStale`,",
+        "## `cache.size`",
+        "## `cache.calculatedSize`",
+        "## `set(key, value, [{ size, sizeCalculation, ttl, noDisposeOnSet, start, status }])`",
+        "## `get(key, { updateAgeOnGet, allowStale, status } = {}) => value`",
+        "## `async fetch(key, options = {}) => Promise`",
+        "## `peek(key, { allowStale } = {}) => value`",
+        "## `has(key, { updateAgeOnHas, status } = {}) => Boolean`",
+        "## `delete(key)`",
+        "## `clear()`",
+        "## `keys()`",
+        "## `rkeys()`",
+        "## `values()`",
+        "## `rvalues()`",
+        "## `entries()`",
+        "## `rentries()`",
+        "## `find(fn, [getOptions])`",
+        "## `dump()`",
+        "## `load(entries)`",
+        "## `purgeStale()`",
+        "## `getRemainingTTL(key)`",
+        "## `forEach(fn, [thisp])`",
+        "## `rforEach(fn, [thisp])`",
+        "## `pop()`",
+        "## Internal Methods and Properties",
+        "# Status Tracking",
+        "# Storage Bounds Safety",
+        "# Performance",
+        "# Breaking Changes in Version 7"
+      ],
+      "mtime": 1776474448,
+      "size": 36667
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/mitt/README.md",
+      "title": "Mitt",
+      "summary": "<p align=\"center\"> <img src=\"https://i.imgur.com/BqsX9NT.png\" width=\"300\" height=\"300\" alt=\"mitt\"> <br> <a href=\"https://www.npmjs.org/package/mitt\"><img src=\"https://img.shields.io/npm/v/mitt.svg\" alt=\"npm\"></a> <img src=\"https://github.com/developit/mitt/workflows/CI/badge.svg\" alt=\"build status\"> <a href=\"https://unpkg.com/mitt/dist/mitt.js\"><img src=\"https://img.badgesize.io/https://unpkg.com/",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "mitt"
+      ],
+      "headings": [
+        "# Table of Contents",
+        "# Install",
+        "# Usage",
+        "## Typescript",
+        "# Examples & Demos",
+        "# API",
+        "### Table of Contents",
+        "## mitt",
+        "## all",
+        "## on",
+        "### Parameters",
+        "## off",
+        "### Parameters",
+        "## emit",
+        "### Parameters",
+        "# Contribute",
+        "## Reporting Issues",
+        "## Submitting pull requests",
+        "# License"
+      ],
+      "mtime": 1776474448,
+      "size": 6274
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/mkdirp-classic/README.md",
+      "title": "mkdirp-classic",
+      "summary": "Just a non-deprecated mirror of [mkdirp 0.5.2](https://github.com/substack/node-mkdirp/tree/0.5.1) for use in modules where we depend on the non promise interface.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "mkdirp-classic"
+      ],
+      "headings": [
+        "# Usage",
+        "# License"
+      ],
+      "mtime": 1776474448,
+      "size": 279
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/ms/license.md",
+      "title": "license",
+      "summary": "The MIT License (MIT)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "ms"
+      ],
+      "headings": [],
+      "mtime": 1776474448,
+      "size": 1077
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/ms/readme.md",
+      "title": "ms",
+      "summary": "[![Build Status](https://travis-ci.org/zeit/ms.svg?branch=master)](https://travis-ci.org/zeit/ms) [![Join the community on Spectrum](https://withspectrum.github.io/badge/badge.svg)](https://spectrum.chat/zeit)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "ms"
+      ],
+      "headings": [
+        "# Examples",
+        "## Convert from Milliseconds",
+        "## Time Format Written-Out",
+        "# Features",
+        "# Related Packages",
+        "# Caught a Bug?"
+      ],
+      "mtime": 1776474448,
+      "size": 2037
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/netmask/CHANGELOG.md",
+      "title": "CHANGELOG",
+      "summary": "> This version contains an important security fix. If you are using netmask `<=2.0.0`, please upgrade to `2.0.1` or above.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "netmask"
+      ],
+      "headings": [
+        "# v2.0.1 (Mar 29, 2021)",
+        "## IMPORTANT: Security Fix",
+        "## Bugfixes",
+        "## Internal Changes",
+        "# v2.0.0 (Mar 19, 2021)",
+        "## Breaking Change",
+        "## Bugfixes",
+        "# v1.1.0 (Mar 18, 2021)",
+        "## IMPORTANT: Security Fix",
+        "## Other Changes",
+        "# v1.0.6 (May 30, 2016)"
+      ],
+      "mtime": 1776474448,
+      "size": 2308
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/netmask/CREDITS.md",
+      "title": "CREDITS",
+      "summary": "Credits =======",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "netmask"
+      ],
+      "headings": [],
+      "mtime": 1776474448,
+      "size": 1396
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/netmask/README.md",
+      "title": "README",
+      "summary": "Netmask =======",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "netmask"
+      ],
+      "headings": [],
+      "mtime": 1776474448,
+      "size": 3935
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/node-fetch/LICENSE.md",
+      "title": "LICENSE",
+      "summary": "The MIT License (MIT)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "node-fetch"
+      ],
+      "headings": [],
+      "mtime": 1776474448,
+      "size": 1079
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/node-fetch/README.md",
+      "title": "README",
+      "summary": "node-fetch ==========",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "node-fetch"
+      ],
+      "headings": [
+        "# Motivation",
+        "# Features",
+        "# Difference from client-side fetch",
+        "# Installation",
+        "# Loading and configuring the module",
+        "# Common Usage",
+        "### Plain text or HTML",
+        "### JSON",
+        "### Simple Post",
+        "### Post with JSON",
+        "### Post with form parameters",
+        "### Handling exceptions",
+        "### Handling client and server errors",
+        "# Advanced Usage",
+        "### Streams",
+        "### Buffer",
+        "### Accessing Headers and other Meta data",
+        "### Extract Set-Cookie Header",
+        "### Post data using a file stream",
+        "### Post with form-data (detect multipart)",
+        "### Request cancellation with AbortSignal",
+        "# API",
+        "## fetch(url[, options])",
+        "## Options",
+        "#### Default Headers",
+        "#### Custom Agent",
+        "## Class: Request",
+        "### new Request(input[, options])",
+        "## Class: Response",
+        "### new Response([body[, options]])",
+        "### response.ok",
+        "### response.redirected",
+        "## Class: Headers",
+        "### new Headers([init])",
+        "## Interface: Body",
+        "### body.body",
+        "### body.bodyUsed",
+        "### body.arrayBuffer()",
+        "### body.blob()",
+        "### body.json()",
+        "### body.text()",
+        "### body.buffer()",
+        "### body.textConverted()",
+        "## Class: FetchError",
+        "## Class: AbortError",
+        "# Acknowledgement",
+        "# License"
+      ],
+      "mtime": 1776474449,
+      "size": 21332
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/once/README.md",
+      "title": "once",
+      "summary": "Only call a function once.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "once"
+      ],
+      "headings": [
+        "# usage",
+        "# `once.strict(func)`"
+      ],
+      "mtime": 1776474449,
+      "size": 1772
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/pac-proxy-agent/README.md",
+      "title": "README",
+      "summary": "pac-proxy-agent ===============",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "pac-proxy-agent"
+      ],
+      "headings": [
+        "## A [PAC file][pac-wikipedia] proxy `http.Agent` implementation for HTTP and HTTPS"
+      ],
+      "mtime": 1776474449,
+      "size": 821
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/pac-resolver/README.md",
+      "title": "README",
+      "summary": "pac-resolver ============",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "pac-resolver"
+      ],
+      "headings": [
+        "## Generates an asynchronous resolver function from a [PAC file][pac-wikipedia]",
+        "## pac(qjs: QuickJSWASMModule, pacFileContents: string | Buffer, options?: PacResolverOptions) \u2192 Function"
+      ],
+      "mtime": 1776474449,
+      "size": 1970
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/pend/README.md",
+      "title": "Pend",
+      "summary": "Dead-simple optimistic async helper.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "pend"
+      ],
+      "headings": [
+        "# Usage"
+      ],
+      "mtime": 1776474449,
+      "size": 973
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/playwright-core/README.md",
+      "title": "playwright-core",
+      "summary": "This package contains the no-browser flavor of [Playwright](http://github.com/microsoft/playwright).",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "playwright-core"
+      ],
+      "headings": [],
+      "mtime": 1776474449,
+      "size": 120
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/playwright/README.md",
+      "title": "\ud83c\udfad Playwright",
+      "summary": "[![npm version](https://img.shields.io/npm/v/playwright.svg)](https://www.npmjs.com/package/playwright) <!-- GEN:chromium-version-badge -->[![Chromium version](https://img.shields.io/badge/chromium-145.0.7632.6-blue.svg?logo=google-chrome)](https://www.chromium.org/Home)<!-- GEN:stop --> <!-- GEN:firefox-version-badge -->[![Firefox version](https://img.shields.io/badge/firefox-146.0.1-blue.svg?log",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "playwright"
+      ],
+      "headings": [
+        "# [Documentation](https://playwright.dev) | [API reference](https://playwright.dev/docs/api/class-playwright)",
+        "# Installation",
+        "## Using init command",
+        "## Manually",
+        "# Capabilities",
+        "## Resilient \u2022 No flaky tests",
+        "## No trade-offs \u2022 No limits",
+        "## Full isolation \u2022 Fast execution",
+        "## Powerful Tooling",
+        "# Examples",
+        "### Page screenshot",
+        "### Mobile and geolocation",
+        "### Evaluate in browser context",
+        "### Intercept network requests",
+        "# Resources"
+      ],
+      "mtime": 1776474454,
+      "size": 8124
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/playwright/lib/agents/playwright-test-coverage.prompt.md",
+      "title": "playwright-test-coverage.prompt",
+      "summary": "--- agent: ${defaultAgentName} description: Produce test coverage ---",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "playwright",
+        "lib",
+        "agents"
+      ],
+      "headings": [],
+      "mtime": 1776474454,
+      "size": 1294
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/playwright/lib/agents/playwright-test-generate.prompt.md",
+      "title": "playwright-test-generate.prompt",
+      "summary": "--- agent: playwright-test-generator description: Generate test plan ---",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "playwright",
+        "lib",
+        "agents"
+      ],
+      "headings": [],
+      "mtime": 1776474454,
+      "size": 175
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/playwright/lib/agents/playwright-test-generator.agent.md",
+      "title": "For each test you generate",
+      "summary": "--- name: playwright-test-generator description: Use this agent when you need to create automated browser tests using Playwright model: sonnet color: blue tools: - search - playwright-test/browser_click - playwright-test/browser_drag - playwright-test/browser_evaluate - playwright-test/browser_file_upload - playwright-test/browser_handle_dialog - playwright-test/browser_hover - playwright-test/bro",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "playwright",
+        "lib",
+        "agents"
+      ],
+      "headings": [
+        "## 1. Adding New Todos",
+        "### 1.1 Add Valid Todo",
+        "### 1.2 Add Multiple Todos"
+      ],
+      "mtime": 1776474454,
+      "size": 3336
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/playwright/lib/agents/playwright-test-heal.prompt.md",
+      "title": "playwright-test-heal.prompt",
+      "summary": "--- agent: playwright-test-healer description: Fix tests ---",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "playwright",
+        "lib",
+        "agents"
+      ],
+      "headings": [],
+      "mtime": 1776474454,
+      "size": 105
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/playwright/lib/agents/playwright-test-healer.agent.md",
+      "title": "playwright-test-healer.agent",
+      "summary": "--- name: playwright-test-healer description: Use this agent when you need to debug and fix failing Playwright tests model: sonnet color: red tools: - search - edit - playwright-test/browser_console_messages - playwright-test/browser_evaluate - playwright-test/browser_generate_locator - playwright-test/browser_network_requests - playwright-test/browser_snapshot - playwright-test/test_debug - playw",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "playwright",
+        "lib",
+        "agents"
+      ],
+      "headings": [],
+      "mtime": 1776474454,
+      "size": 2847
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/playwright/lib/agents/playwright-test-plan.prompt.md",
+      "title": "playwright-test-plan.prompt",
+      "summary": "--- agent: playwright-test-planner description: Create test plan ---",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "playwright",
+        "lib",
+        "agents"
+      ],
+      "headings": [],
+      "mtime": 1776474454,
+      "size": 196
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/playwright/lib/agents/playwright-test-planner.agent.md",
+      "title": "playwright-test-planner.agent",
+      "summary": "--- name: playwright-test-planner description: Use this agent when you need to create comprehensive test plan for a web application or website model: sonnet color: green tools: - search - playwright-test/browser_click - playwright-test/browser_close - playwright-test/browser_console_messages - playwright-test/browser_drag - playwright-test/browser_evaluate - playwright-test/browser_file_upload - p",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "playwright",
+        "lib",
+        "agents"
+      ],
+      "headings": [],
+      "mtime": 1776474454,
+      "size": 2757
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/progress/CHANGELOG.md",
+      "title": "CHANGELOG",
+      "summary": "2.0.0 / 2017-04-04 ==================",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "progress"
+      ],
+      "headings": [],
+      "mtime": 1776474456,
+      "size": 3388
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/progress/Readme.md",
+      "title": "Readme",
+      "summary": "Flexible ascii progress bar.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "progress"
+      ],
+      "headings": [
+        "# Installation",
+        "# Usage",
+        "## Options",
+        "## Tokens",
+        "## Custom Tokens",
+        "# Examples",
+        "## Download",
+        "## Interrupt",
+        "# License"
+      ],
+      "mtime": 1776474456,
+      "size": 3516
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/proxy-agent/README.md",
+      "title": "README",
+      "summary": "proxy-agent ===========",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "proxy-agent"
+      ],
+      "headings": [
+        "## Maps proxy protocols to `http.Agent` implementations",
+        "## new ProxyAgent(options?: ProxyAgentOptions)"
+      ],
+      "mtime": 1776474456,
+      "size": 3773
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/proxy-from-env/README.md",
+      "title": "proxy-from-env",
+      "summary": "[![Build Status](https://travis-ci.org/Rob--W/proxy-from-env.svg?branch=master)](https://travis-ci.org/Rob--W/proxy-from-env) [![Coverage Status](https://coveralls.io/repos/github/Rob--W/proxy-from-env/badge.svg?branch=master)](https://coveralls.io/github/Rob--W/proxy-from-env?branch=master)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "proxy-from-env"
+      ],
+      "headings": [
+        "# Example",
+        "# Environment variables",
+        "## NO\\_PROXY",
+        "## \\*\\_PROXY",
+        "# External resources"
+      ],
+      "mtime": 1776474456,
+      "size": 5270
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/pump/README.md",
+      "title": "pump",
+      "summary": "pump is a small node module that pipes streams together and destroys all of them if one of them closes.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "pump"
+      ],
+      "headings": [
+        "# What problem does it solve?",
+        "# Usage",
+        "# License",
+        "# Related",
+        "# For enterprise"
+      ],
+      "mtime": 1776474456,
+      "size": 2449
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/pump/SECURITY.md",
+      "title": "SECURITY",
+      "summary": "To report a security vulnerability, please use the [Tidelift security contact](https://tidelift.com/security). Tidelift will coordinate the fix and disclosure.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "pump"
+      ],
+      "headings": [
+        "# Security contact information"
+      ],
+      "mtime": 1776474456,
+      "size": 193
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/puppeteer-core/README.md",
+      "title": "Puppeteer",
+      "summary": "[![Build status](https://github.com/puppeteer/puppeteer/workflows/CI/badge.svg)](https://github.com/puppeteer/puppeteer/actions?query=workflow%3ACI) [![npm puppeteer package](https://img.shields.io/npm/v/puppeteer.svg)](https://npmjs.org/package/puppeteer)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "puppeteer-core"
+      ],
+      "headings": [
+        "### [Guides](https://pptr.dev/category/guides) | [API](https://pptr.dev/api) | [FAQ](https://pptr.dev/faq) | [Contributing](https://pptr.dev/contributing) | [Troubleshooting](https://pptr.dev/troubleshooting)",
+        "### What can I do?",
+        "# Getting Started",
+        "## Installation",
+        "### Configuration",
+        "### `puppeteer-core`",
+        "## Usage",
+        "### Example",
+        "## Default runtime settings",
+        "### Using Docker",
+        "### Using Chrome Extensions",
+        "# Resources",
+        "# Contributing",
+        "# FAQ"
+      ],
+      "mtime": 1776474456,
+      "size": 9654
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/puppeteer-core/src/injected/README.md",
+      "title": "Injected",
+      "summary": "This folder contains code that is injected into every Puppeteer execution context. Each file is transpiled using esbuild into a script in `src/generated` which is then imported into server code.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "puppeteer-core",
+        "src",
+        "injected"
+      ],
+      "headings": [],
+      "mtime": 1776474469,
+      "size": 262
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/puppeteer-core/src/templates/README.md",
+      "title": "Templated Artifacts",
+      "summary": "These files are generated as TypeScript files in the `src/generated` folder.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "puppeteer-core",
+        "src",
+        "templates"
+      ],
+      "headings": [],
+      "mtime": 1776474470,
+      "size": 100
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/smart-buffer/README.md",
+      "title": "Api Reference:",
+      "summary": "smart-buffer  [![Build Status](https://travis-ci.org/JoshGlazebrook/smart-buffer.svg?branch=master)](https://travis-ci.org/JoshGlazebrook/smart-buffer)  [![Coverage Status](https://coveralls.io/repos/github/JoshGlazebrook/smart-buffer/badge.svg?branch=master)](https://coveralls.io/github/JoshGlazebrook/smart-buffer?branch=master) =============",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "smart-buffer"
+      ],
+      "headings": [
+        "# Breaking Changes in v4.0",
+        "# Looking for v3 docs?",
+        "# Installing:",
+        "# Using smart-buffer",
+        "## Simple Example",
+        "# Write vs Insert",
+        "# Constructing a smart-buffer",
+        "# Constructing",
+        "## constructor()",
+        "## constructor([options])",
+        "## Class Method: fromBuffer(buffer[, encoding])",
+        "## Class Method: fromSize(size[, encoding])",
+        "## Class Method: fromOptions(options)",
+        "# Integers",
+        "## buff.readInt8([offset])",
+        "## buff.readUInt8([offset])",
+        "## buff.readInt16BE([offset])",
+        "## buff.readInt16LE([offset])",
+        "## buff.readUInt16BE([offset])",
+        "## buff.readUInt16LE([offset])",
+        "## buff.readInt32BE([offset])",
+        "## buff.readInt32LE([offset])",
+        "## buff.readUInt32BE([offset])",
+        "## buff.readUInt32LE([offset])",
+        "## buff.writeInt8(value[, offset])",
+        "## buff.writeUInt8(value[, offset])",
+        "## buff.insertInt8(value, offset)",
+        "## buff.insertUInt8(value, offset)",
+        "## buff.writeInt16BE(value[, offset])",
+        "## buff.writeInt16LE(value[, offset])",
+        "## buff.writeUInt16BE(value[, offset])",
+        "## buff.writeUInt16LE(value[, offset])",
+        "## buff.insertInt16BE(value, offset)",
+        "## buff.insertInt16LE(value, offset)",
+        "## buff.insertUInt16BE(value, offset)",
+        "## buff.insertUInt16LE(value, offset)",
+        "## buff.writeInt32BE(value[, offset])",
+        "## buff.writeInt32LE(value[, offset])",
+        "## buff.writeUInt32BE(value[, offset])",
+        "## buff.writeUInt32LE(value[, offset])",
+        "## buff.insertInt32BE(value, offset)",
+        "## buff.insertInt32LE(value, offset)",
+        "## buff.insertUInt32BE(value, offset)",
+        "## buff.nsertUInt32LE(value, offset)",
+        "# Floating Point Numbers",
+        "## buff.readFloatBE([offset])",
+        "## buff.readFloatLE([offset])",
+        "## buff.readDoubleBE([offset])",
+        "## buff.readDoubleLE([offset])",
+        "## buff.writeFloatBE(value[, offset])",
+        "## buff.writeFloatLE(value[, offset])",
+        "## buff.insertFloatBE(value, offset)",
+        "## buff.insertFloatLE(value, offset)",
+        "## buff.writeDoubleBE(value[, offset])",
+        "## buff.writeDoubleLE(value[, offset])",
+        "## buff.insertDoubleBE(value, offset)",
+        "## buff.insertDoubleLE(value, offset)",
+        "# Strings",
+        "## buff.readString()",
+        "## buff.readString(size[, encoding])",
+        "## buff.readString(encoding)",
+        "## buff.writeString(value)",
+        "## buff.writeString(value[, offset])",
+        "## buff.writeString(value[, encoding])",
+        "## buff.writeString(value[, offset[, encoding]])",
+        "## buff.insertString(value, offset[, encoding])",
+        "# Null Terminated Strings",
+        "## buff.readStringNT()",
+        "## buff.readStringNT(encoding)",
+        "## buff.writeStringNT(value)",
+        "## buff.writeStringNT(value[, offset])",
+        "## buff.writeStringNT(value[, encoding])",
+        "## buff.writeStringNT(value[, offset[, encoding]])",
+        "## buff.insertStringNT(value, offset[, encoding])",
+        "# Buffers",
+        "## buff.readBuffer([length])",
+        "## buff.writeBuffer(value[, offset])",
+        "## buff.insertBuffer(value, offset)",
+        "## buff.readBufferNT()",
+        "## buff.writeBufferNT(value[, offset])",
+        "## buff.insertBufferNT(value, offset)",
+        "# Offsets",
+        "## buff.readOffset",
+        "## buff.readOffset(offset)",
+        "## buff.writeOffset",
+        "## buff.writeOffset(offset)",
+        "## buff.encoding",
+        "## buff.encoding(encoding)",
+        "# Other",
+        "## buff.clear()",
+        "## buff.remaining()",
+        "## buff.internalBuffer",
+        "## buff.toBuffer()",
+        "## buff.toString([encoding])",
+        "## buff.destroy()",
+        "# License"
+      ],
+      "mtime": 1776474470,
+      "size": 18782
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/smart-buffer/docs/CHANGELOG.md",
+      "title": "Change Log",
+      "summary": "> Released 07/24/2019 * Adds int64 support for node v12+ * Drops support for node v4",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "smart-buffer",
+        "docs"
+      ],
+      "headings": [
+        "# 4.1.0",
+        "# 4.0",
+        "## New Features",
+        "## Breaking Changes",
+        "## Other Changes",
+        "# 3.0.3",
+        "# 3.0.2",
+        "## Bug Fixes",
+        "# 3.0.1",
+        "## Bug Fixes",
+        "# 3.0",
+        "## Bug Fixes",
+        "# 2.0",
+        "## New Features:",
+        "## Bug Fixes:"
+      ],
+      "mtime": 1776474470,
+      "size": 2298
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/smart-buffer/docs/README_v3.md",
+      "title": "Api Reference:",
+      "summary": "smart-buffer  [![Build Status](https://travis-ci.org/JoshGlazebrook/smart-buffer.svg?branch=master)](https://travis-ci.org/JoshGlazebrook/smart-buffer)  [![Coverage Status](https://coveralls.io/repos/github/JoshGlazebrook/smart-buffer/badge.svg?branch=master)](https://coveralls.io/github/JoshGlazebrook/smart-buffer?branch=master) =============",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "smart-buffer",
+        "docs"
+      ],
+      "headings": [
+        "## What it's useful for:",
+        "### Note:",
+        "# Breaking Changes with 2.0",
+        "# Breaking Changes with 3.0",
+        "# Installing:",
+        "# Using smart-buffer",
+        "## Example",
+        "## Constructing a smart-buffer",
+        "# Backwards Compatibility:",
+        "# Reading Data",
+        "# Reading Numeric Values",
+        "# Reading String Values",
+        "## SmartBuffer.readStringNT( [encoding] )",
+        "## SmartBuffer.readString( [length] )",
+        "## SmartBuffer.readString( [encoding] )",
+        "## SmartBuffer.readString( [length], [encoding] )",
+        "# Reading Buffer Values",
+        "## SmartBuffer.readBuffer( length )",
+        "## SmartBuffer.readBufferNT()",
+        "# Writing Data",
+        "# Writing Numeric Values",
+        "## SmartBuffer.writeInt8( value, [offset] )",
+        "# Writing String Values",
+        "## SmartBuffer.writeStringNT( value, [offset], [encoding] )",
+        "## SmartBuffer.writeStringNT( value, [offset] )",
+        "## SmartBuffer.writeStringNT( value, [encoding] )",
+        "## SmartBuffer.writeString( value, [offset], [encoding] )",
+        "## SmartBuffer.writeString( value, [offset] )",
+        "## SmartBuffer.writeString( value, [encoding] )",
+        "# Writing Buffer Values",
+        "## SmartBuffer.writeBuffer( value, [offset] )",
+        "## SmartBuffer.writeBufferNT( value, [offset] )",
+        "# Utility Functions",
+        "## SmartBuffer.clear()",
+        "## SmartBuffer.remaining()",
+        "## SmartBuffer.skip( value )",
+        "## SmartBuffer.rewind( value )",
+        "## SmartBuffer.moveTo( position )",
+        "## SmartBuffer.toBuffer()",
+        "## SmartBuffer.toString( [encoding] )",
+        "# Properties",
+        "## SmartBuffer.length",
+        "# License"
+      ],
+      "mtime": 1776474470,
+      "size": 12570
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/smart-buffer/docs/ROADMAP.md",
+      "title": "ROADMAP",
+      "summary": "",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "smart-buffer",
+        "docs"
+      ],
+      "headings": [],
+      "mtime": 1776474470,
+      "size": 0
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/socks-proxy-agent/README.md",
+      "title": "README",
+      "summary": "socks-proxy-agent ================",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "socks-proxy-agent"
+      ],
+      "headings": [
+        "## A SOCKS proxy `http.Agent` implementation for HTTP and HTTPS",
+        "### `ws` WebSocket connection example"
+      ],
+      "mtime": 1776474470,
+      "size": 1260
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/socks/README.md",
+      "title": "socks  [![Build Status](https://travis-ci.org/JoshGlazebrook/socks.svg?branch=master)](https://travis-ci.org/JoshGlazebrook/socks)  [![Coverage Status](https://coveralls.io/repos/github/JoshGlazebrook/socks/badge.svg?branch=master)](https://coveralls.io/github/JoshGlazebrook/socks?branch=v2)",
+      "summary": "Fully featured SOCKS proxy client supporting SOCKSv4, SOCKSv4a, and SOCKSv5. Includes Bind and Associate functionality.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "socks"
+      ],
+      "headings": [
+        "## Features",
+        "## Requirements",
+        "## Looking for v1?",
+        "# Installation",
+        "# Usage",
+        "# Quick Start Example",
+        "# Chaining Proxies",
+        "# Bind Example (TCP Relay)",
+        "# Associate Example (UDP Relay)",
+        "# Additional Examples",
+        "# Migrating from v1",
+        "# Api Reference:",
+        "## SocksClient",
+        "## new SocksClient(options)",
+        "## SocksClientOptions",
+        "## Class Method: SocksClient.createConnection(options[, callback])",
+        "## Class Method: SocksClient.createConnectionChain(options[, callback])",
+        "## Class Method: SocksClient.createUDPFrame(details)",
+        "## Class Method: SocksClient.parseUDPFrame(data)",
+        "# Event: 'error'",
+        "# Event: 'bound'",
+        "# Event: 'established'",
+        "# client.connect()",
+        "# client.socksClientOptions"
+      ],
+      "mtime": 1776474470,
+      "size": 23342
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/socks/docs/examples/index.md",
+      "title": "socks examples",
+      "summary": "[Connect command](typescript/connectExample.md)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "socks",
+        "docs",
+        "examples"
+      ],
+      "headings": [
+        "# TypeScript Examples",
+        "# JavaScript Examples"
+      ],
+      "mtime": 1776474470,
+      "size": 354
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/socks/docs/examples/javascript/associateExample.md",
+      "title": "socks examples",
+      "summary": "The associate command tells the SOCKS proxy server to establish a UDP relay. The server binds to a new UDP port and communicates the newly opened port back to the origin client. From here, any SOCKS UDP frame packets sent to this special UDP port on the Proxy server will be forwarded to the desired destination, and any responses will be forwarded back to the origin client (you).",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "socks",
+        "docs",
+        "examples",
+        "javascript"
+      ],
+      "headings": [
+        "# Example for SOCKS 'associate' command",
+        "# Usage"
+      ],
+      "mtime": 1776474470,
+      "size": 3274
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/socks/docs/examples/javascript/bindExample.md",
+      "title": "socks examples",
+      "summary": "The bind command tells the SOCKS proxy server to bind and listen on a new TCP port for an incoming connection. It communicates the newly opened port back to the origin client. Once a incoming connection is accepted by the SOCKS proxy server it then communicates the remote host that connected to the SOCKS proxy back through the same initial connection via the origin client.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "socks",
+        "docs",
+        "examples",
+        "javascript"
+      ],
+      "headings": [
+        "# Example for SOCKS 'bind' command",
+        "# Usage"
+      ],
+      "mtime": 1776474470,
+      "size": 2772
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/socks/docs/examples/javascript/connectExample.md",
+      "title": "socks examples",
+      "summary": "The connect command is the most common use-case for a SOCKS proxy. This establishes a direct connection to a destination host through a proxy server. The destination host only has knowledge of the proxy server connecting to it and does not know about the origin client (you).",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "socks",
+        "docs",
+        "examples",
+        "javascript"
+      ],
+      "headings": [
+        "# Example for SOCKS 'connect' command",
+        "## Using createConnection with async/await",
+        "## Using createConnection with Promises",
+        "## Using createConnection with callbacks",
+        "## Using event handlers"
+      ],
+      "mtime": 1776474470,
+      "size": 7567
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/socks/docs/examples/typescript/associateExample.md",
+      "title": "socks examples",
+      "summary": "The associate command tells the SOCKS proxy server to establish a UDP relay. The server binds to a new UDP port and communicates the newly opened port back to the origin client. From here, any SOCKS UDP frame packets sent to this special UDP port on the Proxy server will be forwarded to the desired destination, and any responses will be forwarded back to the origin client (you).",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "socks",
+        "docs",
+        "examples",
+        "typescript"
+      ],
+      "headings": [
+        "# Example for SOCKS 'associate' command",
+        "# Usage"
+      ],
+      "mtime": 1776474470,
+      "size": 3337
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/socks/docs/examples/typescript/bindExample.md",
+      "title": "socks examples",
+      "summary": "The bind command tells the SOCKS proxy server to bind and listen on a new TCP port for an incoming connection. It communicates the newly opened port back to the origin client. Once a incoming connection is accepted by the SOCKS proxy server it then communicates the remote host that connected to the SOCKS proxy back through the same initial connection via the origin client.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "socks",
+        "docs",
+        "examples",
+        "typescript"
+      ],
+      "headings": [
+        "# Example for SOCKS 'bind' command",
+        "# Usage"
+      ],
+      "mtime": 1776474470,
+      "size": 2838
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/socks/docs/examples/typescript/connectExample.md",
+      "title": "socks examples",
+      "summary": "The connect command is the most common use-case for a SOCKS proxy. This establishes a direct connection to a destination host through a proxy server. The destination host only has knowledge of the proxy server connecting to it and does not know about the origin client (you).",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "socks",
+        "docs",
+        "examples",
+        "typescript"
+      ],
+      "headings": [
+        "# Example for SOCKS 'connect' command",
+        "## Using createConnection with async/await",
+        "## Using createConnection with Promises",
+        "## Using createConnection with callbacks",
+        "## Using event handlers"
+      ],
+      "mtime": 1776474470,
+      "size": 7738
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/socks/docs/index.md",
+      "title": "Documentation",
+      "summary": "- [API Reference](https://github.com/JoshGlazebrook/socks#api-reference)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "socks",
+        "docs"
+      ],
+      "headings": [],
+      "mtime": 1776474470,
+      "size": 129
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/socks/docs/migratingFromV1.md",
+      "title": "socks",
+      "summary": "For the most part, migrating from v1 takes minimal effort as v2 still supports factory creation of proxy connections with callback support.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "socks",
+        "docs"
+      ],
+      "headings": [
+        "# Migrating from v1",
+        "## Notable breaking changes",
+        "## Before (v1)",
+        "## After (v2)"
+      ],
+      "mtime": 1776474470,
+      "size": 2629
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/source-map/CHANGELOG.md",
+      "title": "Change Log",
+      "summary": "* Fix for regression when people were using numbers as names in source maps. See",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "source-map"
+      ],
+      "headings": [
+        "# 0.5.6",
+        "# 0.5.5",
+        "# 0.5.4",
+        "# 0.5.3",
+        "# 0.5.2",
+        "# 0.5.1",
+        "# 0.5.0",
+        "# 0.4.4",
+        "# 0.4.3",
+        "# 0.4.2",
+        "# 0.4.1",
+        "# 0.4.0",
+        "# 0.3.0",
+        "# 0.2.0",
+        "# 0.1.43",
+        "# 0.1.42",
+        "# 0.1.41",
+        "# 0.1.40",
+        "# 0.1.39",
+        "# 0.1.38",
+        "# 0.1.37",
+        "# 0.1.36",
+        "# 0.1.35",
+        "# 0.1.34",
+        "# 0.1.33",
+        "# 0.1.32",
+        "# 0.1.31",
+        "# 0.1.30",
+        "# 0.1.29",
+        "# 0.1.28",
+        "# 0.1.27",
+        "# 0.1.26",
+        "# 0.1.25",
+        "# 0.1.24",
+        "# 0.1.23",
+        "# 0.1.22",
+        "# 0.1.21",
+        "# 0.1.20",
+        "# 0.1.19",
+        "# 0.1.18",
+        "# 0.1.17",
+        "# 0.1.16",
+        "# 0.1.15",
+        "# 0.1.14",
+        "# 0.1.13",
+        "# 0.1.12",
+        "# 0.1.11",
+        "# 0.1.10"
+      ],
+      "mtime": 1776474470,
+      "size": 7884
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/source-map/README.md",
+      "title": "Source Map",
+      "summary": "[![Build Status](https://travis-ci.org/mozilla/source-map.png?branch=master)](https://travis-ci.org/mozilla/source-map)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "source-map"
+      ],
+      "headings": [
+        "# Use with Node",
+        "# Use on the Web",
+        "# Table of Contents",
+        "# Examples",
+        "## Consuming a source map",
+        "## Generating a source map",
+        "### With SourceNode (high level API)",
+        "### With SourceMapGenerator (low level API)",
+        "# API",
+        "## SourceMapConsumer",
+        "### new SourceMapConsumer(rawSourceMap)",
+        "### SourceMapConsumer.prototype.computeColumnSpans()",
+        "### SourceMapConsumer.prototype.originalPositionFor(generatedPosition)",
+        "### SourceMapConsumer.prototype.generatedPositionFor(originalPosition)",
+        "### SourceMapConsumer.prototype.allGeneratedPositionsFor(originalPosition)",
+        "### SourceMapConsumer.prototype.hasContentsOfAllSources()",
+        "### SourceMapConsumer.prototype.sourceContentFor(source[, returnNullOnMissing])",
+        "### SourceMapConsumer.prototype.eachMapping(callback, context, order)",
+        "## SourceMapGenerator",
+        "### new SourceMapGenerator([startOfSourceMap])",
+        "### SourceMapGenerator.fromSourceMap(sourceMapConsumer)",
+        "### SourceMapGenerator.prototype.addMapping(mapping)",
+        "### SourceMapGenerator.prototype.setSourceContent(sourceFile, sourceContent)",
+        "### SourceMapGenerator.prototype.applySourceMap(sourceMapConsumer[, sourceFile[, sourceMapPath]])",
+        "### SourceMapGenerator.prototype.toString()",
+        "## SourceNode",
+        "### new SourceNode([line, column, source[, chunk[, name]]])",
+        "### SourceNode.fromStringWithSourceMap(code, sourceMapConsumer[, relativePath])",
+        "### SourceNode.prototype.add(chunk)",
+        "### SourceNode.prototype.prepend(chunk)",
+        "### SourceNode.prototype.setSourceContent(sourceFile, sourceContent)",
+        "### SourceNode.prototype.walk(fn)",
+        "### SourceNode.prototype.walkSourceContents(fn)",
+        "### SourceNode.prototype.join(sep)",
+        "### SourceNode.prototype.replaceRight(pattern, replacement)",
+        "### SourceNode.prototype.toString()",
+        "### SourceNode.prototype.toStringWithSourceMap([startOfSourceMap])"
+      ],
+      "mtime": 1776474470,
+      "size": 24072
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/streamx/README.md",
+      "title": "streamx",
+      "summary": "An iteration of the Node.js core streams with a series of improvements.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "streamx"
+      ],
+      "headings": [
+        "# Main improvements from Node.js core stream",
+        "### Proper lifecycle support.",
+        "### Easy error handling",
+        "### `pipe()` error handles",
+        "### All streams are both binary and object mode streams",
+        "### Simplicity",
+        "### Backwards compat",
+        "### Smaller browser footprint",
+        "### AbortSignal support",
+        "# Usage",
+        "# API",
+        "# Readable Stream",
+        "### `rs = new stream.Readable([options])`",
+        "### `rs._read(cb)`",
+        "### `drained = rs.push(data)`",
+        "### `data = rs.read()`",
+        "### `rs.unshift(data)`",
+        "### `rs._open(cb)`",
+        "### `rs._destroy(cb)`",
+        "### `rs._predestroy()`",
+        "### `rs.destroy([error])`",
+        "### `rs.pause()`",
+        "### `rs.resume()`",
+        "### `bool = Readable.isPaused(rs)`",
+        "### `writableStream = rs.pipe(writableStream, [callback])`",
+        "### `rs.on('readable')`",
+        "### `rs.on('data', data)`",
+        "### `rs.on('end')`",
+        "### `rs.on('close')`",
+        "### `rs.on('error', err)`",
+        "### `rs.on('piping', dest)`",
+        "### `rs.destroyed`",
+        "### `bool = Readable.isBackpressured(rs)`",
+        "### `stream = Readable.from(arrayOrBufferOrStringOrAsyncIterator)`",
+        "# Writable Stream",
+        "### `ws = new stream.Writable([options])`",
+        "### `ws._open(cb)`",
+        "### `ws._destroy(cb)`",
+        "### `ws._predestroy()`",
+        "### `ws.destroy([error])`",
+        "### `drained = ws.write(data)`",
+        "### `ws._write(data, callback)`",
+        "### `ws._writev(batch, callback)`",
+        "### `ws.end()`",
+        "### `ws._final(callback)`",
+        "### `ws.on('finish')`",
+        "### `ws.on('close')`",
+        "### `ws.on('error', err)`",
+        "### `ws.on('pipe', src)`",
+        "### `ws.destroyed`",
+        "### `bool = Writable.isBackpressured(ws)`",
+        "### `bool = await Writable.drained(ws)`",
+        "# Duplex Stream",
+        "### `s = new stream.Duplex([options])`",
+        "# Transform Stream",
+        "### `ts = new stream.Transform([options])`",
+        "### `ts._transform(data, callback)`",
+        "# Pipeline",
+        "### `lastStream = stream.pipeline(...streams, [done])`",
+        "### `promise = stream.pipelinePromise(...streams)`",
+        "# Helpers",
+        "### `bool = isStream(stream)`",
+        "### `bool = isStreamx(stream)`",
+        "### `err = getStreamError(stream, [options])`",
+        "# Utilities",
+        "# Contributing",
+        "# License"
+      ],
+      "mtime": 1776474471,
+      "size": 16320
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/string-width/readme.md",
+      "title": "string-width",
+      "summary": "> Get the visual width of a string - the number of columns required to display it",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "string-width"
+      ],
+      "headings": [
+        "# Install",
+        "# Usage",
+        "# Related"
+      ],
+      "mtime": 1776474471,
+      "size": 1396
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/strip-ansi/readme.md",
+      "title": "strip-ansi [![Build Status](https://travis-ci.org/chalk/strip-ansi.svg?branch=master)](https://travis-ci.org/chalk/strip-ansi)",
+      "summary": "> Strip [ANSI escape codes](https://en.wikipedia.org/wiki/ANSI_escape_code) from a string",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "strip-ansi"
+      ],
+      "headings": [
+        "# Install",
+        "# Usage",
+        "# strip-ansi for enterprise",
+        "# Related",
+        "# Maintainers"
+      ],
+      "mtime": 1776474471,
+      "size": 1599
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/tar-fs/README.md",
+      "title": "tar-fs",
+      "summary": "Filesystem bindings for [tar-stream](https://github.com/mafintosh/tar-stream).",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "tar-fs"
+      ],
+      "headings": [
+        "# Usage",
+        "# Copy a directory",
+        "# Interaction with [`tar-stream`](https://github.com/mafintosh/tar-stream)",
+        "# License"
+      ],
+      "mtime": 1776474471,
+      "size": 4427
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/tar-stream/README.md",
+      "title": "tar-stream",
+      "summary": "tar-stream is a streaming tar parser and generator and nothing else. It operates purely using streams which means you can easily extract/parse tarballs without ever hitting the file system.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "tar-stream"
+      ],
+      "headings": [
+        "# Usage",
+        "# Related",
+        "# Packing",
+        "# Extracting",
+        "# Extracting as an async iterator",
+        "# Headers",
+        "# Modifying existing tarballs",
+        "# Saving tarball to fs",
+        "# Performance"
+      ],
+      "mtime": 1776474471,
+      "size": 5554
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/teex/README.md",
+      "title": "teex",
+      "summary": "Turn a readable stream into multiple readable [streamx streams](https://github.com/mafintosh/streamx).",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "teex"
+      ],
+      "headings": [
+        "# Usage",
+        "# API",
+        "### `const streams = tee(s, [howMany])`",
+        "# License"
+      ],
+      "mtime": 1776474471,
+      "size": 566
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/text-decoder/README.md",
+      "title": "text-decoder",
+      "summary": "Streaming text decoder that preserves multibyte Unicode characters.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "text-decoder"
+      ],
+      "headings": [
+        "# Usage",
+        "# API",
+        "### `const td = new TextDecoder([encoding])`",
+        "### `const string = td.push(data)`",
+        "### `const string = td.end([data])`",
+        "# License"
+      ],
+      "mtime": 1776474471,
+      "size": 714
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/tslib/README.md",
+      "title": "tslib",
+      "summary": "This is a runtime library for [TypeScript](https://www.typescriptlang.org/) that contains all of the TypeScript helper functions.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "tslib"
+      ],
+      "headings": [
+        "# npm",
+        "# yarn",
+        "# bower",
+        "# JSPM",
+        "### For bower and JSPM users",
+        "# Deployment"
+      ],
+      "mtime": 1776474471,
+      "size": 4033
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/tslib/SECURITY.md",
+      "title": "SECURITY",
+      "summary": "<!-- BEGIN MICROSOFT SECURITY.MD V0.0.7 BLOCK -->",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "tslib"
+      ],
+      "headings": [
+        "# Security",
+        "# Reporting Security Issues",
+        "# Preferred Languages",
+        "# Policy"
+      ],
+      "mtime": 1776474471,
+      "size": 2757
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/unbzip2-stream/README.md",
+      "title": "README",
+      "summary": "[![npm version](https://badge.fury.io/js/unbzip2-stream.svg)](http://badge.fury.io/js/unbzip2-stream)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "unbzip2-stream"
+      ],
+      "headings": [],
+      "mtime": 1776474472,
+      "size": 1553
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/undici-types/README.md",
+      "title": "undici-types",
+      "summary": "This package is a dual-publish of the [undici](https://www.npmjs.com/package/undici) library types. The `undici` package **still contains types**. This package is for users who _only_ need undici types (such as for `@types/node`). It is published alongside every release of `undici`, so you can always use the same version.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "undici-types"
+      ],
+      "headings": [],
+      "mtime": 1776474472,
+      "size": 455
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/urlpattern-polyfill/README.md",
+      "title": "README",
+      "summary": "[![run-tests](https://github.com/kenchris/urlpattern-polyfill/actions/workflows/workflow.yml/badge.svg)](https://github.com/kenchris/urlpattern-polyfill/actions/workflows/workflow.yml) [![npm (tag)](https://img.shields.io/npm/v/urlpattern-polyfill/latest?style=flat-square)](https://www.npmjs.com/package/urlpattern-polyfill) ![GitHub](https://img.shields.io/github/license/kenchris/urlpattern-polyfi",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "urlpattern-polyfill"
+      ],
+      "headings": [
+        "# loading as ESM module",
+        "# loading as CommonJs module"
+      ],
+      "mtime": 1776474472,
+      "size": 9206
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/webidl-conversions/LICENSE.md",
+      "title": "The BSD 2-Clause License",
+      "summary": "Copyright (c) 2014, Domenic Denicola All rights reserved.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "webidl-conversions"
+      ],
+      "headings": [],
+      "mtime": 1776474472,
+      "size": 1323
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/webidl-conversions/README.md",
+      "title": "WebIDL Type Conversions on JavaScript Values",
+      "summary": "This package implements, in JavaScript, the algorithms to convert a given JavaScript value according to a given [WebIDL](http://heycam.github.io/webidl/) [type](http://heycam.github.io/webidl/#idl-types).",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "webidl-conversions"
+      ],
+      "headings": [
+        "# API",
+        "# Status",
+        "# Background",
+        "# Don't Use This"
+      ],
+      "mtime": 1776474472,
+      "size": 5480
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/whatwg-url/README.md",
+      "title": "README",
+      "summary": "\ufeff# whatwg-url",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "whatwg-url"
+      ],
+      "headings": [
+        "# Current Status",
+        "# API",
+        "## The `URL` Constructor",
+        "## Low-level URL Standard API"
+      ],
+      "mtime": 1776474472,
+      "size": 5136
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/wrap-ansi/readme.md",
+      "title": "wrap-ansi [![Build Status](https://travis-ci.com/chalk/wrap-ansi.svg?branch=master)](https://travis-ci.com/chalk/wrap-ansi) [![Coverage Status](https://coveralls.io/repos/github/chalk/wrap-ansi/badge.svg?branch=master)](https://coveralls.io/github/chalk/wrap-ansi?branch=master)",
+      "summary": "> Wordwrap a string with [ANSI escape codes](https://en.wikipedia.org/wiki/ANSI_escape_code#Colors_and_Styles)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "wrap-ansi"
+      ],
+      "headings": [
+        "# Install",
+        "# Usage",
+        "# API",
+        "## wrapAnsi(string, columns, options?)",
+        "### string",
+        "### columns",
+        "### options",
+        "#### hard",
+        "#### wordWrap",
+        "#### trim",
+        "# Related",
+        "# Maintainers"
+      ],
+      "mtime": 1776474472,
+      "size": 2745
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/wrappy/README.md",
+      "title": "wrappy",
+      "summary": "Callback wrapping utility",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "wrappy"
+      ],
+      "headings": [
+        "# USAGE"
+      ],
+      "mtime": 1776474472,
+      "size": 685
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/ws/README.md",
+      "title": "ws: a Node.js WebSocket library",
+      "summary": "[![Version npm](https://img.shields.io/npm/v/ws.svg?logo=npm)](https://www.npmjs.com/package/ws) [![CI](https://img.shields.io/github/actions/workflow/status/websockets/ws/ci.yml?branch=master&label=CI&logo=github)](https://github.com/websockets/ws/actions?query=workflow%3ACI+branch%3Amaster) [![Coverage Status](https://img.shields.io/coveralls/websockets/ws/master.svg?logo=coveralls)](https://cov",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "ws"
+      ],
+      "headings": [
+        "# Table of Contents",
+        "# Protocol support",
+        "# Installing",
+        "## Opt-in for performance",
+        "### Legacy opt-in for performance",
+        "# API docs",
+        "# WebSocket compression",
+        "# Usage examples",
+        "## Sending and receiving text data",
+        "## Sending binary data",
+        "## Simple server",
+        "## External HTTP/S server",
+        "## Multiple servers sharing a single HTTP/S server",
+        "## Client authentication",
+        "## Server broadcast",
+        "## Round-trip time",
+        "## Use the Node.js streams API",
+        "## Other examples",
+        "# FAQ",
+        "## How to get the IP address of the client?",
+        "## How to detect and close broken connections?",
+        "## How to connect via a proxy?",
+        "# Changelog",
+        "# License"
+      ],
+      "mtime": 1776474472,
+      "size": 15312
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/y18n/CHANGELOG.md",
+      "title": "Change Log",
+      "summary": "All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "y18n"
+      ],
+      "headings": [
+        "## [5.0.8](https://www.github.com/yargs/y18n/compare/v5.0.7...v5.0.8) (2021-04-07)",
+        "## Bug Fixes",
+        "## [5.0.7](https://www.github.com/yargs/y18n/compare/v5.0.6...v5.0.7) (2021-04-07)",
+        "## Bug Fixes",
+        "## [5.0.6](https://www.github.com/yargs/y18n/compare/v5.0.5...v5.0.6) (2021-04-05)",
+        "## Bug Fixes",
+        "## [5.0.5](https://www.github.com/yargs/y18n/compare/v5.0.4...v5.0.5) (2020-10-25)",
+        "## Bug Fixes",
+        "## [5.0.4](https://www.github.com/yargs/y18n/compare/v5.0.3...v5.0.4) (2020-10-16)",
+        "## Bug Fixes",
+        "## [5.0.3](https://www.github.com/yargs/y18n/compare/v5.0.2...v5.0.3) (2020-10-16)",
+        "## Bug Fixes",
+        "## [5.0.2](https://www.github.com/yargs/y18n/compare/v5.0.1...v5.0.2) (2020-10-01)",
+        "## Bug Fixes",
+        "## [5.0.1](https://www.github.com/yargs/y18n/compare/v5.0.0...v5.0.1) (2020-09-05)",
+        "## Bug Fixes",
+        "# [5.0.0](https://www.github.com/yargs/y18n/compare/v4.0.0...v5.0.0) (2020-09-05)",
+        "## \u26a0 BREAKING CHANGES",
+        "## Features",
+        "## Build System",
+        "## 4.0.1 (2020-10-25)",
+        "## Bug Fixes",
+        "# [4.0.0](https://github.com/yargs/y18n/compare/v3.2.1...v4.0.0) (2017-10-10)",
+        "## Bug Fixes",
+        "## Features",
+        "## BREAKING CHANGES"
+      ],
+      "mtime": 1776474472,
+      "size": 3911
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/y18n/README.md",
+      "title": "y18n",
+      "summary": "[![NPM version][npm-image]][npm-url] [![js-standard-style][standard-image]][standard-url] [![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-1.0.0-yellow.svg)](https://conventionalcommits.org)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "y18n"
+      ],
+      "headings": [
+        "# Examples",
+        "# Deno Example",
+        "# JSON Language Files",
+        "# Methods",
+        "## require('y18n')(config)",
+        "## y18n.\\_\\_(str, arg, arg, arg)",
+        "## y18n.\\_\\_n(singularString, pluralString, count, arg, arg, arg)",
+        "## y18n.setLocale(str)",
+        "## y18n.getLocale()",
+        "## y18n.updateLocale(obj)",
+        "# Supported Node.js Versions",
+        "# License"
+      ],
+      "mtime": 1776474473,
+      "size": 3215
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/yargs-parser/CHANGELOG.md",
+      "title": "Changelog",
+      "summary": "All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "yargs-parser"
+      ],
+      "headings": [
+        "# [21.1.1](https://github.com/yargs/yargs-parser/compare/yargs-parser-v21.1.0...yargs-parser-v21.1.1) (2022-08-04)",
+        "## Bug Fixes",
+        "# [21.1.0](https://github.com/yargs/yargs-parser/compare/yargs-parser-v21.0.1...yargs-parser-v21.1.0) (2022-08-03)",
+        "## Features",
+        "## Bug Fixes",
+        "## [21.0.1](https://github.com/yargs/yargs-parser/compare/yargs-parser-v21.0.0...yargs-parser-v21.0.1) (2022-02-27)",
+        "## Bug Fixes",
+        "# [21.0.0](https://www.github.com/yargs/yargs-parser/compare/yargs-parser-v20.2.9...yargs-parser-v21.0.0) (2021-11-15)",
+        "## \u26a0 BREAKING CHANGES",
+        "## Bug Fixes",
+        "## Code Refactoring",
+        "## [20.2.9](https://www.github.com/yargs/yargs-parser/compare/yargs-parser-v20.2.8...yargs-parser-v20.2.9) (2021-06-20)",
+        "## Bug Fixes",
+        "## [20.2.8](https://www.github.com/yargs/yargs-parser/compare/yargs-parser-v20.2.7...yargs-parser-v20.2.8) (2021-06-20)",
+        "## Bug Fixes",
+        "## [20.2.7](https://www.github.com/yargs/yargs-parser/compare/v20.2.6...v20.2.7) (2021-03-10)",
+        "## Bug Fixes",
+        "## [20.2.6](https://www.github.com/yargs/yargs-parser/compare/v20.2.5...v20.2.6) (2021-02-22)",
+        "## Bug Fixes",
+        "## [20.2.5](https://www.github.com/yargs/yargs-parser/compare/v20.2.4...v20.2.5) (2021-02-13)",
+        "## Bug Fixes",
+        "## [20.2.4](https://www.github.com/yargs/yargs-parser/compare/v20.2.3...v20.2.4) (2020-11-09)",
+        "## Bug Fixes",
+        "## [20.2.3](https://www.github.com/yargs/yargs-parser/compare/v20.2.2...v20.2.3) (2020-10-16)",
+        "## Bug Fixes",
+        "## [20.2.2](https://www.github.com/yargs/yargs-parser/compare/v20.2.1...v20.2.2) (2020-10-14)",
+        "## Bug Fixes",
+        "## [20.2.1](https://www.github.com/yargs/yargs-parser/compare/v20.2.0...v20.2.1) (2020-10-01)",
+        "## Bug Fixes",
+        "# [20.2.0](https://www.github.com/yargs/yargs-parser/compare/v20.1.0...v20.2.0) (2020-09-21)",
+        "## Features",
+        "## Bug Fixes",
+        "# [20.1.0](https://www.github.com/yargs/yargs-parser/compare/v20.0.0...v20.1.0) (2020-09-20)",
+        "## Features",
+        "## Bug Fixes",
+        "# [20.0.0](https://www.github.com/yargs/yargs-parser/compare/v19.0.4...v20.0.0) (2020-09-09)",
+        "## \u26a0 BREAKING CHANGES",
+        "## Bug Fixes",
+        "## Code Refactoring",
+        "## [19.0.4](https://www.github.com/yargs/yargs-parser/compare/v19.0.3...v19.0.4) (2020-08-27)",
+        "## Bug Fixes",
+        "## [19.0.3](https://www.github.com/yargs/yargs-parser/compare/v19.0.2...v19.0.3) (2020-08-27)",
+        "## Bug Fixes",
+        "## [19.0.2](https://www.github.com/yargs/yargs-parser/compare/v19.0.1...v19.0.2) (2020-08-27)",
+        "## Bug Fixes",
+        "## [19.0.1](https://www.github.com/yargs/yargs-parser/compare/v19.0.0...v19.0.1) (2020-08-09)",
+        "## Bug Fixes",
+        "# [19.0.0](https://www.github.com/yargs/yargs-parser/compare/v18.1.3...v19.0.0) (2020-08-09)",
+        "## \u26a0 BREAKING CHANGES",
+        "## Features",
+        "## Bug Fixes",
+        "## Build System",
+        "## Code Refactoring",
+        "## [18.1.3](https://www.github.com/yargs/yargs-parser/compare/v18.1.2...v18.1.3) (2020-04-16)",
+        "## Bug Fixes",
+        "## [18.1.2](https://www.github.com/yargs/yargs-parser/compare/v18.1.1...v18.1.2) (2020-03-26)",
+        "## Bug Fixes",
+        "## [18.1.1](https://www.github.com/yargs/yargs-parser/compare/v18.1.0...v18.1.1) (2020-03-16)",
+        "## Bug Fixes",
+        "# [18.1.0](https://www.github.com/yargs/yargs-parser/compare/v18.0.0...v18.1.0) (2020-03-07)",
+        "## Features",
+        "# [18.0.0](https://www.github.com/yargs/yargs-parser/compare/v17.1.0...v18.0.0) (2020-03-02)",
+        "## \u26a0 BREAKING CHANGES",
+        "## Features",
+        "# [17.1.0](https://www.github.com/yargs/yargs-parser/compare/v17.0.1...v17.1.0) (2020-03-01)",
+        "## Features",
+        "## [17.0.1](https://www.github.com/yargs/yargs-parser/compare/v17.0.0...v17.0.1) (2020-02-29)",
+        "## Bug Fixes",
+        "# [17.0.0](https://www.github.com/yargs/yargs-parser/compare/v16.1.0...v17.0.0) (2020-02-10)",
+        "## \u26a0 BREAKING CHANGES",
+        "## Features",
+        "## Bug Fixes",
+        "# [16.1.0](https://www.github.com/yargs/yargs-parser/compare/v16.0.0...v16.1.0) (2019-11-01)",
+        "## \u26a0 BREAKING CHANGES",
+        "## Features",
+        "## Reverts"
+      ],
+      "mtime": 1776474473,
+      "size": 16462
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/yargs-parser/README.md",
+      "title": "yargs-parser",
+      "summary": "![ci](https://github.com/yargs/yargs-parser/workflows/ci/badge.svg) [![NPM version](https://img.shields.io/npm/v/yargs-parser.svg)](https://www.npmjs.com/package/yargs-parser) [![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-1.0.0-yellow.svg)](https://conventionalcommits.org) ![nycrc config on GitHub](https://img.shields.io/nycrc/yargs/yargs-parser)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "yargs-parser"
+      ],
+      "headings": [
+        "# Example",
+        "# Deno Example",
+        "# ESM Example",
+        "# API",
+        "## parser(args, opts={})",
+        "## require('yargs-parser').detailed(args, opts={})",
+        "## Configuration",
+        "## short option groups",
+        "## camel-case expansion",
+        "## dot-notation",
+        "## parse numbers",
+        "## parse positional numbers",
+        "## boolean negation",
+        "## combine arrays",
+        "## duplicate arguments array",
+        "## flatten duplicate arrays",
+        "## greedy arrays",
+        "## nargs eats options",
+        "## negation prefix",
+        "## populate --",
+        "## set placeholder key",
+        "## halt at non-option",
+        "## strip aliased",
+        "## strip dashed",
+        "## unknown options as args",
+        "# Supported Node.js Versions",
+        "# Special Thanks",
+        "# License"
+      ],
+      "mtime": 1776474473,
+      "size": 11916
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/yargs/README.md",
+      "title": "README",
+      "summary": "<p align=\"center\"> <img width=\"250\" src=\"https://raw.githubusercontent.com/yargs/yargs/main/yargs-logo.png\"> </p> <h1 align=\"center\"> Yargs </h1> <p align=\"center\"> <b >Yargs be a node.js library fer hearties tryin' ter parse optstrings</b> </p>",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "yargs"
+      ],
+      "headings": [
+        "# Description",
+        "# Installation",
+        "# Usage",
+        "## Simple Example",
+        "## Complex Example",
+        "# Supported Platforms",
+        "## TypeScript",
+        "## Deno",
+        "## ESM",
+        "## Usage in Browser",
+        "# Community",
+        "# Documentation",
+        "## Table of Contents",
+        "# Supported Node.js Versions"
+      ],
+      "mtime": 1776474473,
+      "size": 5974
+    },
+    {
+      "path": "archive/workforce_frontend_app_preclone_20260331_064421/node_modules/yauzl/README.md",
+      "title": "yauzl",
+      "summary": "[![Build Status](https://travis-ci.org/thejoshwolfe/yauzl.svg?branch=master)](https://travis-ci.org/thejoshwolfe/yauzl) [![Coverage Status](https://img.shields.io/coveralls/thejoshwolfe/yauzl.svg)](https://coveralls.io/r/thejoshwolfe/yauzl)",
+      "tags": [
+        "archive",
+        "workforce_frontend_app_preclone_20260331_064421",
+        "node_modules",
+        "yauzl"
+      ],
+      "headings": [
+        "# Usage",
+        "# API",
+        "## open(path, [options], [callback])",
+        "## fromFd(fd, [options], [callback])",
+        "## fromBuffer(buffer, [options], [callback])",
+        "## fromRandomAccessReader(reader, totalSize, [options], [callback])",
+        "## dosDateTimeToDate(date, time)",
+        "## validateFileName(fileName)",
+        "## Class: ZipFile",
+        "### Event: \"entry\"",
+        "### Event: \"end\"",
+        "### Event: \"close\"",
+        "### Event: \"error\"",
+        "### readEntry()",
+        "### openReadStream(entry, [options], callback)",
+        "### close()",
+        "### isOpen",
+        "### entryCount",
+        "### comment",
+        "## Class: Entry",
+        "### fileName",
+        "### extraFields",
+        "### fileComment",
+        "### getLastModDate()",
+        "### isEncrypted()",
+        "### isCompressed()",
+        "## Class: RandomAccessReader",
+        "### randomAccessReader._readStreamForRange(start, end)",
+        "### randomAccessReader.read(buffer, offset, length, position, callback)",
+        "### randomAccessReader.close(callback)",
+        "# How to Avoid Crashing",
+        "# Limitations",
+        "## No Streaming Unzip API",
+        "## Limitted ZIP64 Support",
+        "## ZIP64 Extensible Data Sector Is Ignored",
+        "## No Multi-Disk Archive Support",
+        "## Limited Encryption Handling",
+        "## Local File Headers Are Ignored",
+        "## No CRC-32 Checking",
+        "## versionNeededToExtract Is Ignored",
+        "## No Support For Obscure Compression Methods",
+        "## Data Descriptors Are Ignored",
+        "## Archive Extra Data Record Is Ignored",
+        "## No Language Encoding Flag Support",
+        "# Change History"
+      ],
+      "mtime": 1776474473,
+      "size": 31177
+    },
+    {
+      "path": "planning/HN3T_MASTER_PLAN.md",
+      "title": "\ud83c\udfd7 UNIFIED WORKFORCE + HOSPITABLE OPS MASTER ARCHITECTURE",
+      "summary": "This document is the single cohesive architecture plan combining:",
+      "tags": [
+        "planning"
+      ],
+      "headings": [
+        "# Housekeeping Operations + Workforce Integration (Scheduling/Timeclock)",
+        "## Objective",
+        "# 0) SYSTEM ARCHITECTURE PRINCIPLES",
+        "## Separation of concerns",
+        "## Integration rule",
+        "# 1) BACKEND \u2014 `hospitable-ops` (FastAPI)",
+        "## Stack (use exactly)",
+        "## Project structure (Copilot must follow)",
+        "# 2) DOMAIN MODEL \u2014 Nodes, Edges, State Machines",
+        "# 3) CORE TENANCY (Location Scoped)",
+        "## Business",
+        "## Location",
+        "# 4) RBAC (Location-Scoped)",
+        "## Role",
+        "## Permission",
+        "## RolePermission",
+        "## User",
+        "## UserLocationRole",
+        "## Enforcement",
+        "# 5) HOUSEKEEPING CORE",
+        "## 5.1 Units (Rooms/Spaces)",
+        "## 5.2 Tasks",
+        "## 5.3 Inspections",
+        "## 5.4 Issues",
+        "# 6) CHECKLIST SYSTEM (Iteration 2)",
+        "## ChecklistTemplate",
+        "## ChecklistTemplateItem",
+        "## ChecklistRun",
+        "## ChecklistRunItem",
+        "# 7) INTEGRATION LAYER (Workforce)",
+        "## Tables (references only)",
+        "### EmployeeRef",
+        "### ShiftRef",
+        "## Integration endpoints (Ops receives upserts)",
+        "## Workforce client (httpx) used by Ops",
+        "# 8) EVENT LOGGING (CRITICAL)",
+        "## TaskStatusEvent",
+        "## AuditEvent",
+        "# 9) STATE MACHINES (ENFORCE)",
+        "## Unit status allowed transitions (example policy)",
+        "## Task status allowed transitions",
+        "# 10) BACKEND \u2014 CORE ENDPOINTS",
+        "## Auth",
+        "## Bootstrap",
+        "## Units",
+        "## Tasks",
+        "## Inspections",
+        "## Issues",
+        "## Checklists",
+        "## Events",
+        "# 11) OFFLINE MODE SUPPORT (Backend)",
+        "## Idempotency",
+        "### IdempotencyKey table",
+        "# 12) AUTO-ASSIGNMENT ENGINE",
+        "## Inputs",
+        "## Algorithm",
+        "# 13) Stack",
+        "# 14) NAV STRUCTURE (Collapsible Sidebar)",
+        "# 15) UNITS VIEW",
+        "# 16) TASKS VIEW",
+        "# 17) TASK DETAIL",
+        "# 18) INSPECTOR VIEW",
+        "# 19) UNIT SETUP WIZARD (Manager/Admin)",
+        "# 20) CHECKLIST MANAGER",
+        "# 21) AUTO-ASSIGN UI",
+        "# 22) OFFLINE MODE (Frontend)",
+        "# 23) DEPLOYMENT",
+        "## Backend (local)",
+        "## Frontend",
+        "# 24) BUILD ORDER (Phases)",
+        "## Phase 1 \u2014 Backend foundation",
+        "## Phase 2 \u2014 Frontend foundation",
+        "## Phase 3 \u2014 Inspections + Issues",
+        "## Phase 4 \u2014 Wizard + Checklists",
+        "## Phase 5 \u2014 Auto-assign + Offline",
+        "# DONE WHEN"
+      ],
+      "mtime": 1776474473,
+      "size": 38323
+    },
+    {
+      "path": "planning/README.md",
+      "title": "README",
+      "summary": "Planning docs: use for long-form plans and master plans. Canonical: HN3T_MASTER_PLAN.md Edit: Add proposal drafts and approved plans here.",
+      "tags": [
+        "planning"
+      ],
+      "headings": [],
+      "mtime": 1776474474,
+      "size": 139
+    },
+    {
+      "path": "planning/rbac_inventory.md",
+      "title": "rbac_inventory",
+      "summary": "RBAC Inventory (generated)",
+      "tags": [
+        "planning"
+      ],
+      "headings": [],
+      "mtime": 1777095950,
+      "size": 2162
+    },
+    {
+      "path": "planning/workforce_consolidated_master_plan_2026-04-17.md",
+      "title": "Workforce Consolidated Master Plan",
+      "summary": "**Prepared:** April 17, 2026",
+      "tags": [
+        "planning"
+      ],
+      "headings": [
+        "# 1. Executive Summary",
+        "# 2. Source Basis and Freshness",
+        "# 3. Canonical Architectural Decisions",
+        "## Identity and workforce linkage",
+        "## Tenancy and scoping",
+        "## RBAC model",
+        "## Hospitable integration rules",
+        "# 4. Program Scope and Product Shape",
+        "# 5. Current Working Repo and Environment Context",
+        "# 6. Major Workstreams",
+        "## Foundation architecture",
+        "## Backend core",
+        "## Hospitable Ops",
+        "## Workforce Web UI",
+        "## Deployment and boundaries",
+        "## Planning framework",
+        "## Future modules",
+        "# 7. Backend Master Plan",
+        "## Planes",
+        "## Core entities",
+        "## Core backend rules",
+        "## Hospitable data model direction",
+        "## Required endpoint families",
+        "# 8. Workforce Web UI Plan",
+        "## Primary direction",
+        "## Required shell capabilities",
+        "## Target route families",
+        "## Known phased order",
+        "## Illustrative target information architecture",
+        "# 9. Hospitable Ops Plan Inside the Workforce Program",
+        "## Purpose",
+        "## Core domain expectations",
+        "## Out-of-scope protections",
+        "# 10. Planning and Execution Operating Model",
+        "## Recommended execution discipline",
+        "# 11. Deployment, Boundaries, and Runtime Shape",
+        "# 12. Recommended Near-Term Sequence",
+        "# 13. Open Decisions and Design Questions",
+        "# Appendix A. Working Acceptance Criteria by Area",
+        "## Identity and access",
+        "## Backend core",
+        "## Workforce Web UI",
+        "## Hospitable Ops",
+        "## Deployment",
+        "# Appendix B. Source Summary for This Consolidation"
+      ],
+      "mtime": 1776474474,
+      "size": 19724
+    },
+    {
+      "path": "workstreams/README.md",
+      "title": "README",
+      "summary": "Workstreams index: lists active workstreams and doc status labels. - workforce-web-ui: Working (edit active frontend docs here) - hospitable-ops: Working (core execution docs) - deployment-boundaries: Reference (deployment and boundary docs) - future-modules: Archived/Working (future work; largely reference)",
+      "tags": [
+        "workstreams"
+      ],
+      "headings": [],
+      "mtime": 1776474474,
+      "size": 310
+    },
+    {
+      "path": "workstreams/future-modules/AI_WIDGET_AGENT_IMPLEMENTATION_PLAN.md",
+      "title": "AI Widget Agent \u2014 Implementation Plan",
+      "summary": "Use this plan as a stepwise implementation roadmap for adding an AI-driven widget building capability to the platform without sacrificing RBAC, maintainability, or layout consistency.",
+      "tags": [
+        "workstreams",
+        "future-modules"
+      ],
+      "headings": [
+        "# Phase 0 \u2014 Foundation Rules",
+        "## Objective",
+        "## Deliverables",
+        "## Acceptance Criteria",
+        "# Phase 1 \u2014 Manifest + Persistence",
+        "## Objective",
+        "## Tasks",
+        "## Acceptance Criteria",
+        "# Phase 2 \u2014 Frontend Widget Registry",
+        "## Objective",
+        "## Tasks",
+        "## Acceptance Criteria",
+        "# Phase 3 \u2014 Validation Services",
+        "## Objective",
+        "## Tasks",
+        "## Acceptance Criteria",
+        "# Phase 4 \u2014 Agent Draft Endpoint",
+        "## Objective",
+        "## Tasks",
+        "## Acceptance Criteria",
+        "# Phase 5 \u2014 Preview + Refine Flow",
+        "## Objective",
+        "## Tasks",
+        "## Acceptance Criteria",
+        "# Phase 6 \u2014 Publish + Install Workflow",
+        "## Objective",
+        "## Tasks",
+        "## Acceptance Criteria",
+        "# Phase 7 \u2014 Domain Packs",
+        "## Objective",
+        "## Suggested Order",
+        "## Deliverables Per Pack",
+        "## Acceptance Criteria",
+        "# Phase 8 \u2014 Reviewed Backend Stub Generation",
+        "## Objective",
+        "## Rules",
+        "## Acceptance Criteria",
+        "# Non-Goals for MVP",
+        "# Definition of Done"
+      ],
+      "mtime": 1776474474,
+      "size": 5468
+    },
+    {
+      "path": "workstreams/workforce-web-ui/CI_TRIGGER_ATTEMPT.md",
+      "title": "CI_TRIGGER_ATTEMPT",
+      "summary": "CI trigger attempt details",
+      "tags": [
+        "workstreams",
+        "workforce-web-ui"
+      ],
+      "headings": [],
+      "mtime": 1776474474,
+      "size": 1639
+    },
+    {
+      "path": "workstreams/workforce-web-ui/OFF_HOST_PLAYWRIGHT_RUNBOOK.md",
+      "title": "OFF_HOST_PLAYWRIGHT_RUNBOOK",
+      "summary": "OFF-HOST / Supported-container Playwright validation runbook",
+      "tags": [
+        "workstreams",
+        "workforce-web-ui"
+      ],
+      "headings": [],
+      "mtime": 1776474474,
+      "size": 5839
+    },
+    {
+      "path": "workstreams/workforce-web-ui/PROGRESS_REPORT_FRONTEND.md",
+      "title": "Playwright/browser validation plan - progress report",
+      "summary": "last_completed_task: prepare-github-actions-browser-validation next_suggested_task: rerun-browser-functional-validation-in-supported-environment",
+      "tags": [
+        "workstreams",
+        "workforce-web-ui"
+      ],
+      "headings": [],
+      "mtime": 1776474474,
+      "size": 4626
+    },
+    {
+      "path": "workstreams/workforce-web-ui/QA-cutover-plan.md",
+      "title": "QA-cutover-plan",
+      "summary": "QA Cutover Plan \u2014 Canonical Build Validation",
+      "tags": [
+        "workstreams",
+        "workforce-web-ui"
+      ],
+      "headings": [],
+      "mtime": 1776474474,
+      "size": 6143
+    },
+    {
+      "path": "workstreams/workforce-web-ui/README.frontend-deploy.md",
+      "title": "Frontend Deployment README (operational canonical artifact)",
+      "summary": "This document records the operational release pipeline for the currently-deployed frontend artifact and provides explicit archive/restore/runbook steps. Do not run commands herein without following your site's change/maintenance window and backup procedures.",
+      "tags": [
+        "workstreams",
+        "workforce-web-ui"
+      ],
+      "headings": [],
+      "mtime": 1776474474,
+      "size": 7194
+    },
+    {
+      "path": "workstreams/workforce-web-ui/ROLLBACK_TO_OPERATIONAL_ARTIFACT.md",
+      "title": "ROLLBACK_TO_OPERATIONAL_ARTIFACT",
+      "summary": "Rollback Procedure \u2014 Restore Operational Artifact",
+      "tags": [
+        "workstreams",
+        "workforce-web-ui"
+      ],
+      "headings": [],
+      "mtime": 1776474474,
+      "size": 3763
+    },
+    {
+      "path": "workstreams/workforce-web-ui/WORKFORCE_WEB_UI_COPILOT_IMPLEMENTATION.md",
+      "title": "WORKFORCE WEB UI \u2014 COPILOT IMPLEMENTATION FILE",
+      "summary": "Use this file as the implementation brief for GitHub Copilot / coding agent.",
+      "tags": [
+        "workstreams",
+        "workforce-web-ui"
+      ],
+      "headings": [
+        "# Goal",
+        "# 2.1 App strategy",
+        "# 2.2 Navigation strategy",
+        "# 2.3 Keep current web stack",
+        "# 2.4 Progressive hardening",
+        "# 4.1 Superadmin workspace",
+        "# 4.2 Tenant admin workspace",
+        "# 4.3 Workforce workspace",
+        "# 4.4 Hospitable workspace",
+        "# 5.1 Current issue",
+        "# 5.2 Refactor target",
+        "## Required route behavior",
+        "## Migration rule",
+        "# 6.1 Create `AppShell`",
+        "# 6.2 Sidebar requirements",
+        "# 6.3 Topbar requirements",
+        "# 6.4 Workspace switcher",
+        "# 7.1 File",
+        "# 7.2 Type shape",
+        "# 7.3 Requirements",
+        "# 8.1 Add files",
+        "# 8.2 Frontend permission model",
+        "# 8.3 Implement helpers",
+        "# 8.4 UI gating",
+        "# 9.1 Add types",
+        "# 9.2 Add hook",
+        "# 9.3 Add bootstrap endpoint if missing",
+        "# 10.1 Preserve hospitable API calls",
+        "# 10.2 Expand by namespace",
+        "# 10.3 Add DTO types",
+        "# 10.4 Superadmin API methods",
+        "# 10.5 Backend alignment",
+        "# 11.1 `/superadmin/page.tsx`",
+        "# 11.2 `/superadmin/businesses/page.tsx`",
+        "# 11.3 `/superadmin/locations/page.tsx`",
+        "# 11.4 `/superadmin/users/page.tsx`",
+        "# 11.5 `/superadmin/roles/page.tsx`",
+        "# 11.6 `/superadmin/permissions/page.tsx`",
+        "# 11.7 `/superadmin/feature-flags/page.tsx`",
+        "# 11.8 `/superadmin/audit-log/page.tsx`",
+        "# 12.1 `/admin/page.tsx`",
+        "# 12.2 `/admin/business-settings/page.tsx`",
+        "# 12.3 `/admin/locations/page.tsx`",
+        "# 12.4 `/admin/members/page.tsx`",
+        "# 12.5 `/admin/roles/page.tsx`",
+        "# 12.6 `/admin/dashboards/page.tsx`",
+        "# 13.1 Pages to move/duplicate cleanly",
+        "# 13.2 Preserve existing API usage",
+        "# 13.3 Upgrade current labels",
+        "# 14.1 `StatusBadge`",
+        "# 14.2 `StatCard`",
+        "# 14.3 `DataTable`",
+        "# 14.4 `FilterBar`",
+        "# 14.5 `WorkspaceHeader`",
+        "# 14.6 `EmptyState`",
+        "# 15.1 Create tokens",
+        "# 15.2 Theme support",
+        "# 15.3 Visual hierarchy",
+        "# 16.1 Current state",
+        "# 16.2 Required refactor",
+        "# 16.3 Hook files",
+        "# 16.4 Minimum behavior",
+        "# 17.1 Bootstrap/session endpoint",
+        "# 17.2 Control-plane endpoints",
+        "# 17.3 Seed/demo endpoints or mock services",
+        "# 18.1 `lib/types/superadmin.ts`",
+        "# 18.2 `lib/types/admin.ts`",
+        "# 18.3 `lib/types/common.ts`",
+        "# 19.1 Refactor existing `Sidebar.tsx`",
+        "# 19.2 Refactor root dashboard",
+        "# 19.3 Preserve API helpers",
+        "# 19.4 Avoid giant monolith files",
+        "# 19.5 Keep placeholders explicit",
+        "# 20.1 Root `/`",
+        "# 20.2 `/superadmin`",
+        "# 20.3 `/admin`",
+        "# 20.4 `/workforce`",
+        "# 20.5 `/hospitable`",
+        "# App shell",
+        "# Routing",
+        "# Navigation",
+        "# Superadmin pages",
+        "# Tenant admin pages",
+        "# Hospitable",
+        "# API client",
+        "# UX"
+      ],
+      "mtime": 1776474474,
+      "size": 26708
+    },
+    {
+      "path": "workstreams/workforce-web-ui/artifact-diffs/route-validation-summary.md",
+      "title": "Route validation summary",
+      "summary": "Playwright browser-level validation did not complete successfully in this environment.",
+      "tags": [
+        "workstreams",
+        "workforce-web-ui",
+        "artifact-diffs"
+      ],
+      "headings": [],
+      "mtime": 1776474474,
+      "size": 994
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Draft CI job (place in .github/workflows/ when ready). This is a safe draft under docs/ci for review.
+name: Publish docs index to dev-hub (draft)
+
+on:
+  workflow_dispatch: {}
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+      - name: Install build deps
+        run: pip install build
+      - name: Build package
+        run: python -m build
+      - name: Package artifact
+        run: echo "artifact prepared" && ls -la dist || true
+      - name: Manual approval (placeholder)
+        run: echo "This job requires manual approval before publishing to dev-hub"

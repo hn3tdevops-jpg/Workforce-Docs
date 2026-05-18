@@ -1,0 +1,11 @@
+{
+  "name": "workforce-docs-index",
+  "version": "0.1.0",
+  "description": "Catalog index for the Workforce docs; used by dev-hub to surface per-module plans.",
+  "catalog_path": "docs/catalog.json",
+  "package_entry": "docs/library",
+  "index_path": "docs/dev_hub/index.html",
+  "index_path": "docs/dev_hub/index.html",
+  "publish_instructions": "Prepare credentials and run: python -m build && gh release create v0.1.0 --notes 'Publish docs index' dist/*",
+  "requires_approval": true
+}

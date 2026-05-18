@@ -1,0 +1,9 @@
+[project]
+name = "docs_index_lib"
+version = "0.1.0"
+description = "Library exposing a machine-readable catalog of the project's docs"
+readme = "README.md"
+
+[build-system]
+requires = ["setuptools>=60.0"]
+build-backend = "setuptools.build_meta"

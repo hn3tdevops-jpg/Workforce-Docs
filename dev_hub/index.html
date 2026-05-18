@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dev Hub — Interactive Docs Index</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Dev Hub — Interactive Docs Index</h1>
+    <p class="lead">Browse, search, and filter the project's documentation catalog.</p>
+  </header>
+
+  <div class="controls">
+    <input id="q" placeholder="Search titles, summaries, paths..." />
+    <select id="tagFilter">
+      <option value="">-- filter by tag --</option>
+    </select>
+    <select id="sort">
+      <option value="mtime">Sort by mtime</option>
+      <option value="title">Sort by title</option>
+      <option value="size">Sort by size</option>
+    </select>
+  </div>
+
+  <main id="results">
+    <p>Loading catalog…</p>
+  </main>
+
+  <script>
+    const catalogPath = '/catalog.json';
+    async function loadCatalog(){
+      try{
+        const r = await fetch(catalogPath);
+        if(!r.ok) throw new Error(r.status+' '+r.statusText);
+        const data = await r.json();
+        renderCatalog(data.items || []);
+      }catch(e){
+        document.getElementById('results').innerText = 'Failed to load catalog: '+e;
+      }
+    }
+
+    function renderCatalog(items){
+      const results = document.getElementById('results');
+      const q = document.getElementById('q');
+      const tagFilter = document.getElementById('tagFilter');
+      const sortSel = document.getElementById('sort');
+
+      // build tag list
+      const tagSet = new Set();
+      items.forEach(it=> (it.tags||[]).forEach(t=>tagSet.add(t)));
+      const tags = Array.from(tagSet).sort();
+      tags.forEach(t=>{
+        const o = document.createElement('option'); o.value=t; o.textContent=t; tagFilter.appendChild(o);
+      });
+
+      function apply(){
+        const qv = q.value.trim().toLowerCase();
+        const tagv = tagFilter.value;
+        const sortv = sortSel.value;
+        let out = items.filter(it=>{
+          if(tagv && !(it.tags||[]).includes(tagv)) return false;
+          if(!qv) return true;
+          return (it.title||'').toLowerCase().includes(qv) || (it.summary||'').toLowerCase().includes(qv) || (it.path||'').toLowerCase().includes(qv);
+        });
+        out.sort((a,b)=>{
+          if(sortv==='title') return (a.title||'').localeCompare(b.title||'');
+          if(sortv==='size') return (b.size||0)-(a.size||0);
+          return (b.mtime||0)-(a.mtime||0);
+        });
+        results.innerHTML='';
+        if(out.length===0) results.innerHTML='<p>No results</p>';
+        out.forEach(it=>{
+          const el = document.createElement('article');
+          el.className='item';
+          const h = document.createElement('h3');
+          const a = document.createElement('a');
+          a.href = it.path;
+          a.textContent = it.title || it.path;
+          h.appendChild(a);
+          const meta = document.createElement('div'); meta.className='meta';
+          meta.textContent = `${it.path} • ${new Date((it.mtime||0)*1000).toISOString().slice(0,10)} • ${it.size||0}B`;
+          const p = document.createElement('p'); p.textContent = it.summary || '';
+          const tagdiv = document.createElement('div'); tagdiv.className='tags';
+          (it.tags||[]).forEach(t=>{ const s = document.createElement('span'); s.className='tag'; s.textContent=t; tagdiv.appendChild(s); })
+          el.appendChild(h); el.appendChild(meta); el.appendChild(p); el.appendChild(tagdiv);
+          results.appendChild(el);
+        });
+      }
+
+      q.addEventListener('input', debounce(apply, 200));
+      tagFilter.addEventListener('change', apply);
+      sortSel.addEventListener('change', apply);
+      apply();
+    }
+
+    function debounce(fn,ms){ let t; return (...a)=>{ clearTimeout(t); t=setTimeout(()=>fn(...a),ms); }; }
+
+    loadCatalog();
+  </script>
+</body>
+</html>
